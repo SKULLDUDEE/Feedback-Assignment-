@@ -1,0 +1,74 @@
+================================================================================
+DATA PREPROCESSING REPORT
+Customer Feedback Analysis System
+================================================================================
+
+Date: 2025-10-30 20:35:40
+
+DATASET SUMMARY
+--------------------------------------------------------------------------------
+Total records after preprocessing: 1209
+Total columns: 15
+
+COLUMNS:
+  - feedback_id
+  - timestamp
+  - source
+  - feedback_text
+  - sentiment
+  - satisfaction_score
+  - customer_id
+  - product_category
+  - cleaned_text
+  - tokens
+  - processed_tokens
+  - processed_text
+  - text_length
+  - word_count
+  - processed_word_count
+
+SENTIMENT DISTRIBUTION:
+  Positive: 481 (39.78%)
+  Negative: 423 (34.99%)
+  Neutral: 303 (25.06%)
+
+SOURCE DISTRIBUTION:
+  social_media: 252 (20.84%)
+  review_site: 250 (20.68%)
+  survey: 247 (20.43%)
+  chat: 240 (19.85%)
+  email: 220 (18.20%)
+
+TEXT STATISTICS:
+  Average text length: 56.87 characters
+  Average word count: 10.85 words
+  Average processed word count: 5.51 words
+
+SATISFACTION SCORE STATISTICS:
+  Mean: 5.95
+  Median: 6.00
+  Std Dev: 3.02
+
+TOP 20 MOST COMMON WORDS (after preprocessing):
+  quality: 292
+  product: 195
+  service: 130
+  experience: 122
+  work: 122
+  customer: 96
+  purchase: 94
+  n't: 89
+  love: 88
+  order: 81
+  expectation: 71
+  week: 65
+  delivery: 63
+  nothing: 59
+  ever: 59
+  worth: 59
+  great: 59
+  best: 58
+  've: 58
+  impressed: 53
+
+================================================================================

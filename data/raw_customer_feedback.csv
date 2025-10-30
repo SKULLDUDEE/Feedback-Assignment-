@@ -1,0 +1,1237 @@
+feedback_id,timestamp,source,feedback_text,sentiment,satisfaction_score,customer_id,product_category
+FB00001,2024-04-28 14:40:00,review_site,Customer service team was incredibly helpful and friendly.     ,Positive,,CUST3588,Electronics
+FB00002,2024-08-14 11:37:00,survey,Very frustrating experience. The stand constantly malfunctions.,Negative,2,CUST8916,Electronics
+FB00003,2024-05-01 12:36:00,review_site,Customer support is non-existent. No one responds to emails.     ,Negative,1,CUST1803,Accessories
+FB00004,2024-05-26 07:38:00,chat,Fantastic experience from start to finish.,Positive,10,CUST2591,Electronics
+FB00005,2024-06-07 14:02:00,survey,Product stopped working after a week. No refund offered.,Negative,3,CUST3877,Software
+FB00006,2024-03-08 17:56:00,survey,Fantastic experience from start to finish.,Positive,9,CUST5835,Service
+FB00007,2024-02-28 14:04:00,email,The monitor meets basic expectations. Nothing more.,Neutral,6,CUST5332,Electronics
+FB00008,2024-08-20 11:43:00,chat,Received damaged product. Return process is a nightmare.,Negative,1,CUST8724,Electronics
+FB00009,2024-10-14 10:58:00,social_media,Absolutely love it! Best monitor I've ever used.,Positive,10,CUST7689,Electronics
+FB00010,2024-03-12 01:02:00,chat,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST7367,Accessories
+FB00011,2024-07-08 21:47:00,review_site,The stand is functional. Nothing to write home about.,Neutral,6,CUST7686,Service
+FB00012,2024-01-17 22:23:00,social_media,Impressed with the product quality. Worth every penny!,Positive,8,CUST9920,Service
+FB00013,2024-02-01 12:17:00,review_site,Impressed with the product quality. Worth every penny!,Positive,10,CUST1349,Electronics
+FB00014,2024-06-19 07:08:00,chat,Satisfactory experience overall. Could be improved.,Neutral,5,CUST6383,Software
+FB00015,2024-01-02 08:54:00,email,Poor quality product. Broke within 2 months of use.,Negative,1,CUST3159,Electronics
+FB00016,2024-07-02 07:37:00,email,Overpriced and underwhelming... Not what I expected at all...,Negative,1,CUST8802,Accessories
+FB00017,2024-07-04 16:37:00,review_site,Love the adapter! It's exactly what I was looking for.,Positive,8,CUST5941,Accessories
+FB00018,2024-01-16 01:30:00,email,I'm thoroughly impressed with the build quality. Works flawlessly!,Positive,9,CUST2323,Service
+FB00019,2024-03-16 02:08:00,survey,Received damaged product. Return process is a nightmare.,Negative,3,CUST9282,Accessories
+FB00020,2024-02-20 22:07:00,social_media,The mobile app exceeded all my expectations. Love it!,Positive,9,CUST8430,Accessories
+FB00021,2024-07-31 23:06:00,survey,The stand is acceptable. Does what it's supposed to do.,Neutral,5,CUST2099,Electronics
+FB00022,2024-02-13 02:27:00,social_media,Love the charger! It's exactly what I was looking for.!!!,Positive,9,CUST7929,Electronics
+FB00023,2024-05-27 19:19:00,chat,Customer support is non-existent. No one responds to emails.,Negative,,CUST2773,Service
+FB00024,2024-10-11 11:07:00,review_site,Customer service team was incredibly helpful and friendly.,Positive,10,CUST1430,Service
+FB00025,2024-01-15 05:17:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST7566,Electronics
+FB00026,2024-03-13 23:40:00,social_media,The headphones is okay. Nothing special but does the job.,Neutral,,CUST3578,Service
+FB00027,2024-06-08 23:20:00,email,Product stopped working after 3 weeks. No refund offered.,Negative,1,CUST5458,Accessories
+FB00028,2024-08-05 15:38:00,social_media,No strong feelings either way. It's just a stand.,Neutral,5,CUST8043,Electronics
+FB00029,2024-05-25 21:43:00,survey,Satisfactory experience overall. Could be improved.,Neutral,5,CUST1897,Electronics
+FB00030,2024-04-14 09:13:00,chat,  Great quality and fast delivery. Will definitely order again!,,8,CUST7229,Software
+FB00031,2024-09-13 17:53:00,email,Average customer service. Got my issue resolved eventually.,Neutral,6,CUST6129,Accessories
+FB00032,2024-10-20 12:45:00,survey,BRILLIANT PRODUCT! EXACTLY AS DESCRIBED AND EVEN BETTER.,Positive,10,CUST6928,Electronics
+FB00033,2024-08-11 03:15:00,social_media,Brilliant product! Exactly as described and even better.    ,Positive,8,CUST3754,Electronics
+FB00034,2024-09-18 20:07:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,2,CUST2684,Software
+FB00035,2024-05-11 06:11:00,survey,Absolutely love it! Best smartwatch I've ever used.,Positive,10,CUST8601,Accessories
+FB00036,2024-10-16 20:40:00,survey,Very poor quality. The customer portal is practically unusable.,Negative,4,CUST5961,Service
+FB00037,2024-01-29 11:32:00,email,"Product is as described. No complaints, no praises.    ",Neutral,5,CUST9307,Accessories
+FB00038,2024-08-24 18:35:00,email,Very disappointed with the quality. Not worth the price.,Negative,2,CUST8381,Electronics
+FB00039,2024-06-24 22:05:00,review_site,Great value for money. Couldn't be happier!,Positive,9,CUST9564,Software
+FB00040,2024-07-05 11:58:00,social_media,Very frustrating experience. The case constantly malfunctions.,Negative,1,CUST2079,Service
+FB00041,2024-02-18 17:43:00,chat,It's an okay product. Some features work better than others.,Neutral,7,CUST6461,Electronics
+FB00042,2024-10-25 21:09:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,1,CUST7171,Service
+FB00043,2024-03-06 21:44:00,social_media,Received the order in 10 days. Everything was in order.,Neutral,6,CUST3953,Software
+FB00044,2024-06-23 15:12:00,review_site,Decent product for the price. Has its pros and cons.,Neutral,5,CUST9843,Electronics
+FB00045,2024-06-21 19:08:00,review_site,Absolutely love it! Best case I've ever used.,Positive,10,CUST3712,Accessories
+FB00046,2024-01-23 13:23:00,social_media,Decent product for the price. Has its pros and cons.,,5,CUST8684,Software
+FB00047,2024-07-07 21:36:00,chat,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST4271,Software
+FB00048,2024-05-08 01:41:00,email,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST5670,Electronics
+FB00049,2024-03-23 08:28:00,survey,Great value for money. Couldn't be happier!,Positive,,CUST6727,Electronics
+FB00050,2024-07-31 01:25:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,3,CUST1461,Service
+FB00051,2024-02-20 22:41:00,chat,The smartwatch is acceptable. Does what it's supposed to do.,Neutral,6,CUST8685,Accessories
+FB00052,2024-01-03 02:01:00,email,Received damaged product. Return process is a nightmare.,Negative,4,CUST5720,Software
+FB00053,2024-06-03 03:03:00,review_site,The payment system is poorly designed and difficult to use...,Negative,1,CUST4963,Software
+FB00054,2024-05-29 13:00:00,email,Absolutely love it! Best charger I've ever used.,Positive,10,CUST9576,Service
+FB00055,2024-02-04 16:34:00,email,Great value for money. Couldn't be happier!,Positive,9,CUST7338,Service
+FB00056,2024-05-09 23:01:00,email,Fantastic experience from start to finish.,Positive,10,CUST6447,Software
+FB00057,2024-01-23 11:34:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST8498,Electronics
+FB00058,2024-05-30 06:02:00,survey,Impressed with the product quality. Worth every penny!,Positive,10,CUST5150,Electronics
+FB00059,2024-04-07 09:22:00,survey,I'm very satisfied with my purchase. The screen works perfectly.,Positive,9,CUST8204,Accessories
+FB00060,2024-06-22 05:31:00,email,The charger is nothing like the description. False advertising!,Negative,4,CUST8055,Software
+FB00061,2024-10-06 09:20:00,review_site,The customer portal doesn't work as advertised. Waste of money.,Negative,4,CUST7981,Software
+FB00062,2024-08-15 11:28:00,email,Very disappointed with the quality. Not worth the price.,Negative,1,CUST7655,Service
+FB00063,2024-09-19 23:43:00,email,Delivery took 2 weeks which is acceptable.,,6,CUST3068,Electronics
+FB00064,2024-04-30 20:23:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,,CUST7095,Accessories
+FB00065,2024-02-09 18:08:00,email,Received the order in 3 hours. Everything was in order.,Neutral,5,CUST1424,Software
+FB00066,2024-09-12 16:24:00,review_site,The screen exceeded all my expectations. Love it!,Positive,8,CUST5678,Accessories
+FB00067,2024-04-12 03:08:00,social_media,"Product is as described. No complaints, no praises.",Neutral,7,CUST6692,Electronics
+FB00068,2024-10-08 17:18:00,chat,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST3275,Software
+FB00069,2024-09-09 00:23:00,chat,The checkout process exceeded all my expectations. Love it!,Positive,10,CUST2412,Electronics
+FB00070,2024-06-07 12:45:00,chat,Very pleased with the purchase. cloud service is excellent quality.,Positive,8,CUST6194,Electronics
+FB00071,2024-08-18 14:43:00,chat,Received the order in 10 days. Everything was in order.,Neutral,5,CUST8088,Electronics
+FB00072,2024-03-04 16:09:00,social_media,Very frustrating experience. The camera constantly malfunctions.,,2,CUST9501,Service
+FB00073,2024-02-10 08:12:00,email,The performance exceeded all my expectations. Love it!,Positive,10,CUST9234,Software
+FB00074,2024-10-24 04:10:00,review_site,VERY POOR QUALITY. THE USER INTERFACE IS PRACTICALLY UNUSABLE.,Negative,4,CUST1496,Accessories
+FB00075,2024-10-06 09:41:00,email,Standard quality. Similar to other software subscription in the market.,Neutral,6,CUST1981,Software
+FB00076,2024-08-13 13:30:00,chat,Exceptional service. The team went above and beyond.    ,Positive,9,CUST7070,Electronics
+FB00077,2024-06-12 07:29:00,review_site,Love the keyboard! It's exactly what I was looking for.  ,Positive,9,CUST7850,Software
+FB00078,2024-03-22 10:59:00,survey,Satisfactory experience overall. Could be improved.,Neutral,7,CUST9171,Service
+FB00079,2024-09-11 00:05:00,email,It's an okay product. Some features work better than others.,Neutral,6,CUST1828,Service
+FB00080,2024-09-10 19:56:00,chat,Product quality is moderate. Neither good nor bad.,Neutral,6,CUST5333,Service
+FB00081,2024-07-25 11:02:00,email,The smartphone quality is subpar. Feels cheap and flimsy.,Negative,3,CUST7329,Accessories
+FB00082,2024-10-08 08:52:00,review_site,Absolutely love it! Best tablet I've ever used.,Positive,9,CUST6990,Software
+FB00083,2024-04-11 19:32:00,chat,  The cloud service quality is subpar. Feels cheap and flimsy.,Negative,4,CUST9446,Software
+FB00084,2024-06-16 19:20:00,review_site,Worst purchase ever. The case is completely useless.,Negative,4,CUST5911,Accessories
+FB00085,2024-01-09 11:21:00,email,The app integration doesn't work as advertised. Waste of money.     ,Negative,2,CUST8871,Software
+FB00086,2024-09-25 20:46:00,email,Absolutely love it! Best case I've ever used.,Positive,,CUST4125,Electronics
+FB00087,2024-08-13 10:26:00,survey,The stand meets basic expectations. Nothing more.,Neutral,7,CUST2020,Software
+FB00088,2024-09-22 06:35:00,survey,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST9734,Service
+FB00089,2024-10-06 11:43:00,chat,Received damaged product. Return process is a nightmare.,Negative,3,CUST5876,Service
+FB00090,2024-04-16 22:45:00,social_media,The router is nothing like the description. False advertising!,Negative,3,CUST2996,Accessories
+FB00091,2024-07-21 11:49:00,social_media,Great quality and fast delivery. Will definitely order again!,Positive,8,CUST8247,Service
+FB00092,2024-09-02 06:12:00,review_site,THE REPORTING FEATURE EXCEEDED ALL MY EXPECTATIONS. LOVE IT!,Positive,8,CUST4697,Software
+FB00093,2024-01-27 03:26:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,1,CUST3587,Accessories
+FB00094,2024-08-31 15:41:00,review_site,Delivery was delayed by 2 months. No communication from the company.,Negative,1,CUST4804,Electronics
+FB00095,2024-03-30 13:56:00,social_media,The search function is amazing. Makes my life so much easier.,Positive,10,CUST1613,Electronics
+FB00096,2024-06-01 18:38:00,review_site,Love the router! It's exactly what I was looking for.,Positive,10,CUST9092,Software
+FB00097,2024-09-15 14:17:00,chat,Delivery was delayed by 3 weeks. No communication from the company.,Negative,3,CUST1230,Service
+FB00098,2024-05-31 18:43:00,survey,The search function is functional but not impressive.,Neutral,5,CUST2562,Software
+FB00099,2024-03-12 15:20:00,social_media,The screen is poorly designed and difficult to use.,Negative,3,CUST5947,Electronics
+FB00100,2024-05-13 20:23:00,review_site,Decent product for the price. Has its pros and cons.,Neutral,6,CUST6095,Electronics
+FB00101,2024-05-31 11:39:00,survey,The performance is poorly designed and difficult to use.,Negative,3,CUST9998,Accessories
+FB00102,2024-10-02 21:52:00,social_media,Impressed with the product quality. Worth every penny!,Positive,10,CUST2279,Electronics
+FB00103,2024-02-01 17:57:00,survey,Great value for money. Couldn't be happier!,Positive,,CUST2904,Software
+FB00104,2024-10-25 15:05:00,email,  Great value for money. Couldn't be happier!,Positive,10,CUST8575,Service
+FB00105,2024-01-12 12:16:00,email,The speaker is okay. Nothing special but does the job.,Neutral,7,CUST9866,Electronics
+FB00106,2024-02-05 15:02:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST7135,Accessories
+FB00107,2024-08-17 12:24:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST9802,Accessories
+FB00108,2024-09-27 04:46:00,review_site,Decent product for the price. Has its pros and cons.,Neutral,7,CUST7948,Accessories
+FB00109,2024-04-27 07:29:00,email,Customer support is non-existent. No one responds to emails.,Negative,1,CUST7868,Electronics
+FB00110,2024-05-03 06:04:00,chat,The payment system doesn't work as advertised. Waste of money.,Negative,,CUST1724,Accessories
+FB00111,2024-08-12 07:34:00,review_site,Delivery was delayed by 10 days. No communication from the company.,Negative,2,CUST6224,Service
+FB00112,2024-05-01 09:56:00,review_site,The cloud service meets basic expectations. Nothing more.,Neutral,,CUST3869,Accessories
+FB00113,2024-10-11 15:03:00,chat,Customer support is non-existent. No one responds to emails.,Negative,4,CUST5913,Accessories
+FB00114,2024-04-04 17:30:00,review_site,The app integration is poorly designed and difficult to use.,Negative,1,CUST7761,Accessories
+FB00115,2024-10-12 16:08:00,survey,The monitor quality is subpar. Feels cheap and flimsy.,Negative,1,CUST7079,Electronics
+FB00116,2024-10-01 23:53:00,email,Impressed with the product quality. Worth every penny!,Positive,10,CUST2192,Software
+FB00117,2024-10-27 23:42:00,social_media,The notification system exceeded all my expectations. Love it!,Positive,9,CUST1251,Software
+FB00118,2024-04-07 23:07:00,social_media,The monitor is nothing like the description. False advertising!,Negative,3,CUST7236,Accessories
+FB00119,2024-09-30 20:22:00,email,Very frustrating experience. The keyboard constantly malfunctions.,Negative,4,CUST8692,Service
+FB00120,2024-04-14 11:20:00,chat,Completely dissatisfied. connectivity doesn't work properly.     ,Negative,2,CUST6404,Software
+FB00121,2024-07-13 18:53:00,social_media,Best purchase I've made this year. software subscription is fantastic!,Positive,9,CUST9005,Accessories
+FB00122,2024-08-23 05:46:00,email,Fantastic experience from start to finish.,Positive,10,CUST9584,Electronics
+FB00123,2024-02-08 21:03:00,email,Terrible experience. The stand stopped working after 6 weeks.,Negative,2,CUST4583,Accessories
+FB00124,2024-07-10 01:39:00,review_site,Absolutely love it! Best software subscription I've ever used.!!!,Positive,8,CUST5501,Service
+FB00125,2024-01-09 16:52:00,chat,Completely dissatisfied. build quality doesn't work properly.,Negative,2,CUST9625,Service
+FB00126,2024-06-30 08:50:00,chat,The headphones quality is subpar. Feels cheap and flimsy.,Negative,2,CUST5914,Electronics
+FB00127,2024-01-17 02:25:00,survey,I'M THOROUGHLY IMPRESSED WITH THE REPORTING FEATURE. WORKS FLAWLESSLY!,Positive,8,CUST8109,Service
+FB00128,2024-10-16 03:57:00,review_site,Received the order in a month. Everything was in order.,Neutral,7,CUST8790,Service
+FB00129,2024-01-24 02:43:00,email,It works as intended. No major issues so far.,Neutral,6,CUST4394,Software
+FB00130,2024-07-22 02:19:00,review_site,Worst purchase ever. The warranty plan is completely useless.,Negative,4,CUST6435,Accessories
+FB00131,2024-03-12 22:46:00,review_site,Outstanding customer support. They resolved my issue in 2 days.!!!,Positive,9,CUST7499,Service
+FB00132,2024-01-16 20:17:00,survey,No strong feelings either way. It's just a software subscription.,Neutral,6,CUST4043,Accessories
+FB00133,2024-02-13 19:18:00,chat,Decent product for the price. Has its pros and cons.,Neutral,7,CUST7383,Service
+FB00134,2024-07-03 03:05:00,chat,Terrible experience. The mouse stopped working after 3 hours.,Negative,1,CUST2430,Software
+FB00135,2024-08-08 14:35:00,review_site,The mobile app exceeded all my expectations... Love it!,Positive,8,CUST6315,Accessories
+FB00136,2024-01-07 09:26:00,survey,The headphones quality is subpar. Feels cheap and flimsy.,Negative,2,CUST3777,Software
+FB00137,2024-05-17 09:17:00,social_media,Very pleased with the purchase. smartwatch is excellent quality.,Positive,9,CUST8933,Electronics
+FB00138,2024-07-03 08:15:00,review_site,  Very pleased with the purchase. speaker is excellent quality.,Positive,9,CUST7224,Service
+FB00139,2024-08-13 10:27:00,chat,Absolutely love it! Best smartwatch I've ever used.,Positive,10,CUST8848,Service
+FB00140,2024-03-31 12:20:00,social_media,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST2865,Software
+FB00141,2024-10-06 05:43:00,email,Awful service. Had to wait a month for a response.,Negative,3,CUST7703,Accessories
+FB00142,2024-03-12 20:19:00,survey,Best purchase I've made this year. keyboard is fantastic!,Positive,8,CUST8851,Accessories
+FB00143,2024-09-30 16:59:00,review_site,The user interface is adequate for my needs.,Neutral,7,CUST2392,Electronics
+FB00144,2024-05-07 21:42:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,4,CUST8052,Electronics
+FB00145,2024-01-06 03:16:00,chat,Decent product for the price. Has its pros and cons.,Neutral,7,CUST8303,Service
+FB00146,2024-07-19 14:49:00,email,Satisfactory experience overall. Could be improved.,Neutral,6,CUST5840,Accessories
+FB00147,2024-02-13 03:53:00,review_site,Poor quality product. Broke within 3 hours of use.,Negative,2,CUST8912,Service
+FB00148,2024-08-31 03:28:00,email,Exceptional service. The team went above and beyond.!!!,Positive,9,CUST3692,Software
+FB00149,2024-09-21 05:35:00,survey,The reporting feature is amazing. Makes my life so much easier.,Positive,8,CUST4022,Software
+FB00150,2024-08-09 12:01:00,chat,Very poor quality. The payment system is practically unusable.,Negative,1,CUST4371,Service
+FB00151,2024-02-02 18:06:00,social_media,The checkout process exceeded all my expectations. Love it!,Positive,8,CUST9019,Service
+FB00152,2024-07-17 19:25:00,social_media,Product stopped working after 3 hours. No refund offered.,Negative,2,CUST2388,Software
+FB00153,2024-06-09 03:15:00,survey,Very frustrating experience. The tablet constantly malfunctions.,Negative,4,CUST3258,Accessories
+FB00154,2024-08-04 05:31:00,chat,Awful service. Had to wait 3 weeks for a response.,Negative,2,CUST6154,Accessories
+FB00155,2024-01-28 11:00:00,survey,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST7703,Accessories
+FB00156,2024-07-31 22:53:00,social_media,Horrible experience. Product arrived broken and dirty.,,2,CUST1535,Service
+FB00157,2024-04-25 17:18:00,email,The notification system is amazing. Makes my life so much easier.,Positive,10,CUST5389,Service
+FB00158,2024-10-04 01:48:00,survey,Exceptional service. The team went above and beyond.   ,Positive,8,CUST5305,Service
+FB00159,2024-02-14 14:55:00,chat,The sound quality doesn't work as advertised. Waste of money.,Negative,4,CUST3281,Software
+FB00160,2024-04-15 01:36:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,,CUST5740,Service
+FB00161,2024-09-20 21:52:00,chat,The mobile app doesn't work as advertised. Waste of money.,Negative,2,CUST5090,Software
+FB00162,2024-06-13 07:48:00,survey,I'm thoroughly impressed with the performance. Works flawlessly!,Positive,10,CUST7146,Accessories
+FB00163,2024-02-08 20:50:00,survey,Outstanding customer support. They resolved my issue in 2 months.,Positive,9,CUST8996,Service
+FB00164,2024-10-24 00:55:00,chat,Outstanding customer support. They resolved my issue in a week.,Positive,9,CUST8039,Software
+FB00165,2024-09-10 08:20:00,email,Very frustrating experience. The router constantly malfunctions.     ,Negative,1,CUST2631,Accessories
+FB00166,2024-01-09 03:59:00,chat,Worst purchase ever. The adapter is completely useless.,Negative,4,CUST3161,Service
+FB00167,2024-03-22 08:05:00,chat,Average customer service. Got my issue resolved eventually.,Neutral,7,CUST1848,Accessories
+FB00168,2024-06-05 23:44:00,review_site,Best purchase I've made this year. stand is fantastic!!!!,Positive,8,CUST4705,Accessories
+FB00169,2024-01-05 00:44:00,survey,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST2463,Electronics
+FB00170,2024-02-22 10:23:00,email,Very frustrating experience. The smartwatch constantly malfunctions.,Negative,2,CUST9691,Electronics
+FB00171,2024-03-25 14:22:00,email,Impressed with the product quality. Worth every penny!,Positive,8,CUST2646,Software
+FB00172,2024-03-04 18:46:00,social_media,It's an okay product. Some features work better than others.,Neutral,5,CUST2380,Software
+FB00173,2024-10-10 19:38:00,review_site,Very poor quality. The battery life is practically unusable.,Negative,2,CUST9348,Software
+FB00174,2024-07-19 09:41:00,review_site,Very disappointed with the quality... Not worth the price...,Negative,1,CUST1197,Service
+FB00175,2024-06-11 04:24:00,email,Satisfactory experience overall. Could be improved.,Neutral,6,CUST1273,Electronics
+FB00176,2024-01-08 08:13:00,review_site,I'm very satisfied with my purchase. The search function works perfectly.,Positive,10,CUST7806,Accessories
+FB00177,2024-07-24 02:40:00,chat,Awful service... Had to wait 2 months for a response...,,2,CUST9788,Service
+FB00178,2024-07-19 18:40:00,survey,  Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST1901,Service
+FB00179,2024-03-30 03:00:00,chat,Poor quality product. Broke within 5 days of use.,Negative,3,CUST7092,Software
+FB00180,2024-05-17 23:56:00,social_media,"It's fine. Not great, not terrible. Just average.",Neutral,5,CUST2262,Accessories
+FB00181,2024-08-21 16:23:00,review_site,Very disappointed with the quality. Not worth the price.,Negative,1,CUST2889,Software
+FB00182,2024-09-17 00:02:00,chat,Terrible experience. The monitor stopped working after 5 days.,Negative,2,CUST1579,Accessories
+FB00183,2024-04-24 10:15:00,review_site,Brilliant product! Exactly as described and even better.,Positive,8,CUST1862,Software
+FB00184,2024-04-24 16:02:00,social_media,It's an okay product. Some features work better than others.,Neutral,6,CUST2415,Accessories
+FB00185,2024-01-05 11:12:00,review_site,Very frustrating experience. The warranty plan constantly malfunctions.,Negative,3,CUST9083,Software
+FB00186,2024-10-06 07:09:00,email,Excellent service! The stand exceeded my expectations. Highly recommend!,Positive,10,CUST6488,Electronics
+FB00187,2024-07-11 23:46:00,survey,Very frustrating experience. The tablet constantly malfunctions.,Negative,4,CUST1981,Software
+FB00188,2024-05-23 02:02:00,email,Decent product for the price. Has its pros and cons.,Neutral,7,CUST2565,Software
+FB00189,2024-07-20 02:37:00,social_media,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST5276,Service
+FB00190,2024-07-20 22:53:00,chat,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST2785,Software
+FB00191,2024-02-24 05:28:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST6051,Accessories
+FB00192,2024-05-15 03:05:00,chat,The user interface is amazing. Makes my life so much easier.,Positive,9,CUST2494,Software
+FB00193,2024-07-01 12:32:00,review_site,  I'm very satisfied with my purchase. The screen works perfectly.,Positive,10,CUST5093,Electronics
+FB00194,2024-08-24 03:51:00,chat,Poor quality product. Broke within 2 days of use.,Negative,2,CUST4246,Accessories
+FB00195,2024-07-09 21:40:00,survey,OUTSTANDING CUSTOMER SUPPORT. THEY RESOLVED MY ISSUE IN A WEEK.,Positive,10,CUST3110,Electronics
+FB00196,2024-06-18 03:02:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST1483,Accessories
+FB00197,2024-08-06 05:22:00,email,Delivery was delayed by 2 months. No communication from the company.,Negative,2,CUST5026,Service
+FB00198,2024-09-12 13:56:00,survey,The software subscription is functional. Nothing to write home about.,Neutral,5,CUST4267,Software
+FB00199,2024-10-05 00:24:00,review_site,Fantastic experience from start to finish.,Positive,10,CUST6269,Accessories
+FB00200,2024-05-18 05:01:00,review_site,The monitor quality is top-notch... Highly recommended!,Positive,,CUST4813,Software
+FB00201,2024-02-21 07:42:00,review_site,The reporting feature is poorly designed and difficult to use.,Negative,2,CUST7363,Service
+FB00202,2024-03-29 05:15:00,chat,Satisfactory experience overall... Could be improved...,Neutral,7,CUST4084,Accessories
+FB00203,2024-10-04 09:11:00,email,The smartphone is nothing like the description. False advertising!,Negative,2,CUST9625,Accessories
+FB00204,2024-01-01 10:58:00,email,It's a decent speaker. Does the job reasonably well.,Neutral,6,CUST1359,Software
+FB00205,2024-10-27 22:58:00,survey,The tablet meets basic expectations. Nothing more.,Neutral,6,CUST2655,Service
+FB00206,2024-06-03 10:08:00,chat,Worst purchase ever. The stand is completely useless.,Negative,3,CUST3872,Accessories
+FB00207,2024-06-06 23:44:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST1530,Software
+FB00208,2024-06-11 19:14:00,chat,Satisfactory experience overall. Could be improved.,Neutral,5,CUST6682,Service
+FB00209,2024-03-26 20:56:00,email,"Product is as described. No complaints, no praises.",Neutral,5,CUST6742,Service
+FB00210,2024-02-25 23:00:00,survey,Very disappointed with the quality. Not worth the price.,Negative,4,CUST7204,Service
+FB00211,2024-10-06 12:06:00,social_media,Very pleased with the purchase. warranty plan is excellent quality.,Positive,8,CUST1328,Service
+FB00212,2024-05-13 03:04:00,email,The camera quality is top-notch. Highly recommended!,Positive,10,CUST6536,Accessories
+FB00213,2024-01-16 13:41:00,review_site,WORST PURCHASE EVER. THE STAND IS COMPLETELY USELESS.,Negative,4,CUST9849,Service
+FB00214,2024-05-24 09:15:00,chat,Love the smartphone! It's exactly what I was looking for.,Positive,9,CUST1893,Service
+FB00215,2024-01-02 13:05:00,survey,Standard quality. Similar to other software subscription in the market.   ,Neutral,5,CUST2892,Service
+FB00216,2024-07-22 15:31:00,social_media,It works as intended. No major issues so far.,Neutral,6,CUST4056,Accessories
+FB00217,2024-01-23 08:28:00,email,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST2404,Service
+FB00218,2024-10-04 13:48:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,10,CUST9773,Accessories
+FB00219,2024-10-20 07:30:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,,CUST3415,Electronics
+FB00220,2024-08-17 05:10:00,survey,The performance is functional but not impressive.,Neutral,,CUST4308,Software
+FB00221,2024-05-12 10:58:00,social_media,"Product is as described. No complaints, no praises.",Neutral,6,CUST9514,Accessories
+FB00222,2024-01-07 22:39:00,review_site,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST2641,Electronics
+FB00223,2024-10-15 03:50:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST8750,Electronics
+FB00224,2024-03-29 08:25:00,chat,The case meets basic expectations. Nothing more.,Neutral,6,CUST1807,Accessories
+FB00225,2024-05-17 11:01:00,chat,Overpriced and underwhelming. Not what I expected at all.,Negative,1,CUST3201,Service
+FB00226,2024-08-14 10:17:00,survey,The sound quality is adequate for my needs.,Neutral,6,CUST9462,Service
+FB00227,2024-01-29 16:50:00,chat,Worst purchase ever. The headphones is completely useless.,Negative,1,CUST4158,Software
+FB00228,2024-01-30 07:02:00,review_site,Exceptional service. The team went above and beyond.,Positive,9,CUST7503,Electronics
+FB00229,2024-01-16 07:23:00,social_media,Very pleased with the purchase. adapter is excellent quality.,Positive,9,CUST3679,Service
+FB00230,2024-02-16 09:01:00,chat,It's an okay product. Some features work better than others.,Neutral,5,CUST4688,Software
+FB00231,2024-05-17 20:26:00,chat,Great value for money. Couldn't be happier!,,,CUST1138,Software
+FB00232,2024-05-09 19:51:00,social_media,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST4575,Accessories
+FB00233,2024-06-03 21:33:00,social_media,Absolutely love it! Best case I've ever used.,Positive,10,CUST5631,Service
+FB00234,2024-02-25 15:04:00,social_media,The keyboard quality is top-notch. Highly recommended!,Positive,10,CUST4086,Software
+FB00235,2024-09-21 07:57:00,social_media,  Very disappointed with the quality. Not worth the price.,Negative,3,CUST7857,Accessories
+FB00236,2024-07-17 23:02:00,review_site,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST8794,Service
+FB00237,2024-09-16 09:54:00,review_site,The camera quality is amazing. Makes my life so much easier.   ,Positive,10,CUST3999,Service
+FB00238,2024-02-15 07:22:00,survey,The mobile app is poorly designed and difficult to use.,Negative,3,CUST2929,Accessories
+FB00239,2024-01-28 20:37:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,10,CUST9680,Service
+FB00240,2024-07-30 01:55:00,survey,The smartwatch meets basic expectations. Nothing more.,Neutral,7,CUST3346,Service
+FB00241,2024-04-02 02:31:00,chat,Overpriced and underwhelming. Not what I expected at all.     ,Negative,2,CUST3595,Accessories
+FB00242,2024-02-15 04:39:00,email,Brilliant product! Exactly as described and even better.,Positive,9,CUST1618,Software
+FB00243,2024-07-10 00:57:00,chat,The cloud service quality is top-notch. Highly recommended!,Positive,10,CUST4707,Service
+FB00244,2024-06-08 04:06:00,survey,The cloud service quality is subpar. Feels cheap and flimsy.  ,Negative,3,CUST9524,Service
+FB00245,2024-08-10 21:08:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST4742,Software
+FB00246,2024-03-08 06:46:00,social_media,  The warranty plan is okay. Nothing special but does the job.,,7,CUST9761,Electronics
+FB00247,2024-01-25 21:06:00,review_site,The smartphone is okay. Nothing special but does the job.,,5,CUST5140,Accessories
+FB00248,2024-03-19 06:44:00,chat,Excellent service! The mouse exceeded my expectations... Highly recommend!,Positive,10,CUST7862,Electronics
+FB00249,2024-09-18 23:39:00,social_media,The build quality doesn't work as advertised. Waste of money.,Negative,2,CUST9571,Software
+FB00250,2024-07-02 22:26:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST6416,Software
+FB00251,2024-01-02 00:42:00,email,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST5192,Software
+FB00252,2024-08-21 09:16:00,social_media,No strong feelings either way. It's just a smartphone.,Neutral,6,CUST6123,Accessories
+FB00253,2024-02-29 03:54:00,social_media,I'm very satisfied with my purchase. The performance works perfectly.,Positive,9,CUST8171,Service
+FB00254,2024-02-17 11:52:00,social_media,The camera quality is top-notch. Highly recommended!,Positive,9,CUST7319,Accessories
+FB00255,2024-08-03 20:56:00,email,Worst purchase ever. The tablet is completely useless.,Negative,2,CUST7816,Accessories
+FB00256,2024-10-18 21:28:00,email,  Worst purchase ever. The case is completely useless.,Negative,4,CUST7738,Accessories
+FB00257,2024-01-24 02:16:00,social_media,The laptop quality is top-notch. Highly recommended!,Positive,8,CUST9504,Electronics
+FB00258,2024-08-09 21:46:00,chat,The checkout process is poorly designed and difficult to use.,Negative,4,CUST1894,Electronics
+FB00259,2024-03-21 16:54:00,chat,The software subscription is nothing like the description. False advertising!,Negative,3,CUST6421,Service
+FB00260,2024-01-26 16:14:00,email,The case is functional... Nothing to write home about...,Neutral,6,CUST9166,Accessories
+FB00261,2024-06-10 03:31:00,review_site,Terrible experience. The tablet stopped working after 24 hours.!!!,Negative,3,CUST4389,Accessories
+FB00262,2024-06-23 11:52:00,review_site,I'm very satisfied with my purchase. The payment system works perfectly.,Positive,10,CUST8751,Service
+FB00263,2024-08-19 03:06:00,review_site,Best purchase I've made this year. laptop is fantastic!,Positive,9,CUST9552,Service
+FB00264,2024-02-24 01:57:00,survey,WORST PURCHASE EVER. THE SOFTWARE SUBSCRIPTION IS COMPLETELY USELESS.,Negative,1,CUST4532,Accessories
+FB00265,2024-04-07 22:21:00,survey,The user interface doesn't work as advertised. Waste of money.,Negative,1,CUST8493,Software
+FB00266,2024-09-12 00:33:00,chat,I'm very satisfied with my purchase. The mobile app works perfectly.,Positive,10,CUST3845,Software
+FB00267,2024-02-23 12:42:00,chat,Absolutely love it! Best router I've ever used.,Positive,10,CUST5482,Accessories
+FB00268,2024-06-24 09:28:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST5897,Service
+FB00269,2024-10-10 20:13:00,chat,Impressed with the product quality. Worth every penny!,Positive,10,CUST3913,Service
+FB00270,2024-02-29 11:35:00,social_media,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST7920,Electronics
+FB00271,2024-09-24 03:01:00,social_media,THE SMARTWATCH QUALITY IS SUBPAR. FEELS CHEAP AND FLIMSY.,Negative,3,CUST3399,Electronics
+FB00272,2024-05-31 06:48:00,chat,The smartphone is functional... Nothing to write home about...,Neutral,6,CUST9370,Service
+FB00273,2024-01-25 12:24:00,chat,COMPLETELY DISSATISFIED. REPORTING FEATURE DOESN'T WORK PROPERLY.,Negative,4,CUST7025,Software
+FB00274,2024-04-09 09:28:00,survey,Worst purchase ever. The headphones is completely useless.,Negative,1,CUST1665,Accessories
+FB00275,2024-05-22 17:16:00,email,Poor quality product. Broke within 2 days of use.,Negative,2,CUST3518,Service
+FB00276,2024-01-27 20:39:00,chat,Standard quality... Similar to other software subscription in the market...,Neutral,5,CUST9529,Electronics
+FB00277,2024-09-15 05:26:00,social_media,The app is functional. Nothing to write home about.,Neutral,5,CUST6424,Service
+FB00278,2024-05-30 06:48:00,email,Very poor quality. The notification system is practically unusable.,Negative,1,CUST6668,Accessories
+FB00279,2024-05-03 20:39:00,email,Absolutely love it! Best monitor I've ever used.,Positive,9,CUST7322,Service
+FB00280,2024-10-03 23:18:00,survey,Terrible experience. The cloud service stopped working after 10 days.,Negative,4,CUST1718,Service
+FB00281,2024-04-08 10:32:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST4492,Accessories
+FB00282,2024-02-23 06:34:00,email,The performance is adequate for my needs.,Neutral,6,CUST2433,Electronics
+FB00283,2024-01-28 05:50:00,survey,Received damaged product. Return process is a nightmare.,Negative,3,CUST7357,Accessories
+FB00284,2024-07-26 13:20:00,email,Excellent service! The case exceeded my expectations... Highly recommend!,Positive,8,CUST6860,Electronics
+FB00285,2024-05-28 21:19:00,email,Absolutely love it! Best headphones I've ever used.,Positive,10,CUST8765,Software
+FB00286,2024-09-30 07:08:00,review_site,I'm thoroughly impressed with the app integration. Works flawlessly!!!!,Positive,10,CUST3316,Electronics
+FB00287,2024-01-22 00:36:00,chat,Absolutely love it! Best case I've ever used.,Positive,9,CUST6633,Software
+FB00288,2024-07-30 20:54:00,chat,Received the order in 3 weeks. Everything was in order.,Neutral,6,CUST2877,Software
+FB00289,2024-10-17 01:54:00,social_media,The reporting feature exceeded all my expectations. Love it!,Positive,8,CUST2608,Software
+FB00290,2024-10-24 15:21:00,chat,Customer support is non-existent. No one responds to emails.,Negative,1,CUST6206,Accessories
+FB00291,2024-08-18 10:39:00,survey,Super happy with my order. Everything arrived perfectly packed.,,9,CUST3762,Electronics
+FB00292,2024-06-09 07:50:00,survey,  Decent product for the price. Has its pros and cons.,Neutral,6,CUST6877,Service
+FB00293,2024-09-06 17:06:00,social_media,The screen is amazing. Makes my life so much easier.,Positive,8,CUST2252,Electronics
+FB00294,2024-01-10 16:40:00,review_site,Excellent service! The warranty plan exceeded my expectations. Highly recommend!,Positive,8,CUST5269,Accessories
+FB00295,2024-03-17 11:25:00,survey,The app integration is poorly designed and difficult to use.,Negative,1,CUST6961,Electronics
+FB00296,2024-05-02 19:43:00,review_site,Delivery took 5 days which is acceptable.,Neutral,7,CUST3395,Accessories
+FB00297,2024-07-02 01:14:00,chat,The monitor is nothing like the description. False advertising!,Negative,1,CUST9485,Service
+FB00298,2024-07-17 15:58:00,social_media,Horrible experience. Product arrived broken and dirty.,Negative,3,CUST9918,Software
+FB00299,2024-07-11 20:24:00,review_site,Fantastic experience from start to finish.,Positive,8,CUST7649,Service
+FB00300,2024-06-25 15:50:00,email,Product quality is moderate. Neither good nor bad.,Neutral,5,CUST9430,Service
+FB00301,2024-04-18 04:11:00,email,The build quality is amazing. Makes my life so much easier.,Positive,9,CUST8889,Accessories
+FB00302,2024-09-02 06:37:00,review_site,WORST PURCHASE EVER. THE STAND IS COMPLETELY USELESS.,Negative,1,CUST3406,Electronics
+FB00303,2024-03-26 08:59:00,email,Delivery took 2 weeks which is acceptable.,Neutral,7,CUST5644,Electronics
+FB00304,2024-04-20 14:38:00,chat,Very pleased with the purchase. software subscription is excellent quality.,Positive,10,CUST3979,Service
+FB00305,2024-03-26 23:43:00,email,The adapter quality is top-notch. Highly recommended!,Positive,8,CUST1271,Software
+FB00306,2024-09-24 16:43:00,review_site,The build quality is adequate for my needs.,Neutral,7,CUST1639,Electronics
+FB00307,2024-02-17 15:42:00,survey,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST7068,Electronics
+FB00308,2024-09-28 13:14:00,review_site,Very pleased with the purchase. case is excellent quality.,Positive,10,CUST2600,Accessories
+FB00309,2024-03-09 08:30:00,social_media,The app integration is poorly designed and difficult to use.,Negative,4,CUST4096,Electronics
+FB00310,2024-01-04 18:33:00,survey,The battery life doesn't work as advertised. Waste of money.,Negative,3,CUST6935,Electronics
+FB00311,2024-03-20 13:41:00,review_site,Product stopped working after 10 days. No refund offered.,Negative,3,CUST5514,Accessories
+FB00312,2024-04-14 13:35:00,social_media,The camera quality exceeded all my expectations. Love it!,Positive,9,CUST6024,Service
+FB00313,2024-07-22 23:08:00,chat,The payment system doesn't work as advertised. Waste of money.     ,Negative,1,CUST7375,Electronics
+FB00314,2024-02-16 04:30:00,email,Absolutely love it! Best stand I've ever used.,Positive,9,CUST1618,Accessories
+FB00315,2024-07-24 19:41:00,email,Extremely disappointed. Won't recommend to anyone.,Negative,4,CUST4304,Service
+FB00316,2024-04-09 01:50:00,email,Absolutely love it! Best cloud service I've ever used.,Positive,10,CUST6893,Software
+FB00317,2024-01-01 05:05:00,review_site,Received damaged product. Return process is a nightmare.,Negative,2,CUST1251,Electronics
+FB00318,2024-02-16 17:18:00,chat,The warranty plan is functional. Nothing to write home about.,Neutral,6,CUST4187,Accessories
+FB00319,2024-07-25 18:00:00,social_media,Received damaged product... Return process is a nightmare...,Negative,3,CUST2917,Service
+FB00320,2024-10-02 18:16:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST1448,Accessories
+FB00321,2024-02-29 08:04:00,review_site,I'm thoroughly impressed with the connectivity. Works flawlessly!,Positive,9,CUST9776,Electronics
+FB00322,2024-05-14 07:18:00,survey,Outstanding customer support. They resolved my issue in a week.,Positive,8,CUST6142,Service
+FB00323,2024-04-21 18:17:00,social_media,The notification system is amazing. Makes my life so much easier.,Positive,8,CUST4387,Software
+FB00324,2024-04-13 07:53:00,email,  Absolutely love it! Best charger I've ever used.,Positive,10,CUST9871,Electronics
+FB00325,2024-09-03 11:39:00,social_media,The software subscription quality is top-notch. Highly recommended!,Positive,10,CUST7518,Software
+FB00326,2024-10-22 04:03:00,survey,  Extremely disappointed. Won't recommend to anyone.,Negative,2,CUST2972,Accessories
+FB00327,2024-06-10 22:00:00,chat,The speaker is okay... Nothing special but does the job...,Neutral,,CUST9987,Service
+FB00328,2024-05-01 08:30:00,survey,Absolutely love it! Best router I've ever used.,Positive,8,CUST7099,Service
+FB00329,2024-07-24 08:28:00,social_media,Delivery took 2 weeks which is acceptable.,Neutral,5,CUST4863,Accessories
+FB00330,2024-07-14 06:09:00,review_site,The software subscription meets basic expectations. Nothing more.,Neutral,5,CUST9748,Service
+FB00331,2024-09-06 09:16:00,social_media,The user interface exceeded all my expectations. Love it!!!!,Positive,8,CUST8807,Electronics
+FB00332,2024-08-18 23:21:00,social_media,Received damaged product. Return process is a nightmare.,Negative,3,CUST1324,Accessories
+FB00333,2024-03-03 11:55:00,social_media,Absolutely love it! Best speaker I've ever used.,Positive,9,CUST6326,Accessories
+FB00334,2024-08-16 02:24:00,social_media,Absolutely love it! Best mouse I've ever used.,Positive,8,CUST7911,Accessories
+FB00335,2024-02-06 02:10:00,social_media,The monitor quality is top-notch. Highly recommended!,Positive,10,CUST7479,Service
+FB00336,2024-08-15 11:47:00,chat,Product stopped working after 24 hours. No refund offered.,Negative,1,CUST4844,Service
+FB00337,2024-02-10 06:10:00,review_site,It's an okay product. Some features work better than others.,Neutral,6,CUST1881,Electronics
+FB00338,2024-07-22 16:48:00,social_media,Customer service was unhelpful and rude. Won't be buying again.,Negative,4,CUST4757,Software
+FB00339,2024-05-25 14:40:00,survey,Great quality and fast delivery. Will definitely order again!    ,Positive,,CUST9856,Service
+FB00340,2024-10-07 14:08:00,review_site,Awful service. Had to wait 6 weeks for a response.,Negative,4,CUST9745,Service
+FB00341,2024-06-26 15:34:00,chat,The payment system is poorly designed and difficult to use.,Negative,3,CUST5973,Electronics
+FB00342,2024-01-01 16:52:00,survey,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST8816,Service
+FB00343,2024-01-05 13:51:00,review_site,Very frustrating experience. The monitor constantly malfunctions.,Negative,4,CUST8161,Accessories
+FB00344,2024-05-07 05:45:00,social_media,It's an okay product... Some features work better than others...,Neutral,7,CUST5664,Service
+FB00345,2024-07-30 06:54:00,social_media,Customer service was unhelpful and rude... Won't be buying again...,Negative,4,CUST9060,Software
+FB00346,2024-06-13 00:09:00,social_media,Very disappointed with the quality. Not worth the price.,Negative,3,CUST3048,Accessories
+FB00347,2024-01-05 07:05:00,survey,The laptop meets basic expectations. Nothing more.,Neutral,6,CUST7084,Accessories
+FB00348,2024-01-17 10:05:00,social_media,GREAT QUALITY AND FAST DELIVERY. WILL DEFINITELY ORDER AGAIN!,Positive,8,CUST7251,Electronics
+FB00349,2024-03-03 22:15:00,email,It's an okay product. Some features work better than others.,Neutral,7,CUST9538,Software
+FB00350,2024-08-30 12:43:00,social_media,Very frustrating experience. The router constantly malfunctions.,Negative,1,CUST8884,Service
+FB00351,2024-04-11 11:56:00,email,I'm very satisfied with my purchase. The build quality works perfectly.,Positive,9,CUST3742,Service
+FB00352,2024-10-26 03:25:00,review_site,Best purchase I've made this year. laptop is fantastic!,Positive,9,CUST3539,Service
+FB00353,2024-02-15 07:10:00,chat,THE HEADPHONES IS NOTHING LIKE THE DESCRIPTION. FALSE ADVERTISING!,Negative,1,CUST8992,Software
+FB00354,2024-06-11 17:50:00,chat,Fantastic experience from start to finish.,Positive,9,CUST5107,Electronics
+FB00355,2024-09-05 22:28:00,review_site,The reporting feature exceeded all my expectations. Love it!,Positive,8,CUST6696,Service
+FB00356,2024-08-27 08:55:00,social_media,It's a decent app. Does the job reasonably well.,Neutral,6,CUST5314,Service
+FB00357,2024-08-20 00:49:00,review_site,Great value for money. Couldn't be happier!,Positive,9,CUST4912,Service
+FB00358,2024-02-02 21:34:00,review_site,The speaker quality is subpar. Feels cheap and flimsy.,,2,CUST5638,Service
+FB00359,2024-07-28 20:20:00,chat,"IT'S FINE. NOT GREAT, NOT TERRIBLE. JUST AVERAGE.",Neutral,5,CUST2753,Accessories
+FB00360,2024-04-08 03:02:00,email,Product stopped working after 10 days. No refund offered.,Negative,3,CUST7002,Software
+FB00361,2024-02-06 00:59:00,social_media,The design is functional but not impressive.,Neutral,5,CUST7814,Service
+FB00362,2024-01-30 19:17:00,email,Great value for money... Couldn't be happier!,Positive,8,CUST4784,Accessories
+FB00363,2024-04-07 06:33:00,email,The camera quality is poorly designed and difficult to use.,Negative,4,CUST6864,Accessories
+FB00364,2024-08-06 03:10:00,review_site,Delivery took 10 days which is acceptable.,Neutral,5,CUST8258,Service
+FB00365,2024-06-10 17:20:00,survey,Customer support is non-existent. No one responds to emails.,Negative,2,CUST5162,Service
+FB00366,2024-08-19 14:25:00,social_media,Terrible experience. The smartphone stopped working after 2 weeks.   ,Negative,1,CUST4635,Software
+FB00367,2024-06-10 00:49:00,chat,Customer service team was incredibly helpful and friendly.,Positive,10,CUST2544,Electronics
+FB00368,2024-08-23 11:09:00,social_media,Poor quality product. Broke within 2 weeks of use.,Negative,3,CUST2505,Accessories
+FB00369,2024-10-18 06:46:00,review_site,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST5921,Electronics
+FB00370,2024-10-22 12:05:00,chat,I'm very satisfied with my purchase. The checkout process works perfectly.,Positive,8,CUST1187,Accessories
+FB00371,2024-01-28 09:33:00,survey,I'M VERY SATISFIED WITH MY PURCHASE. THE REPORTING FEATURE WORKS PERFECTLY.,Positive,,CUST8300,Electronics
+FB00372,2024-04-23 13:18:00,social_media,I'm thoroughly impressed with the performance... Works flawlessly!,Positive,9,CUST2393,Accessories
+FB00373,2024-09-13 13:49:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,9,CUST4212,Software
+FB00374,2024-05-04 02:17:00,social_media,Completely dissatisfied. design doesn't work properly.,Negative,4,CUST6706,Software
+FB00375,2024-06-13 11:38:00,review_site,Terrible experience. The mouse stopped working after 3 hours.,Negative,4,CUST3389,Accessories
+FB00376,2024-01-23 07:12:00,review_site,Customer support is non-existent. No one responds to emails.,Negative,2,CUST3419,Service
+FB00377,2024-01-08 10:44:00,chat,"It's fine... Not great, not terrible... Just average...",Neutral,5,CUST9952,Service
+FB00378,2024-10-07 15:39:00,email,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST5185,Software
+FB00379,2024-01-31 09:12:00,email,Absolutely love it! Best keyboard I've ever used.,Positive,,CUST7367,Service
+FB00380,2024-07-03 03:01:00,email,Standard quality. Similar to other case in the market.,Neutral,7,CUST6168,Accessories
+FB00381,2024-09-29 02:11:00,email,The payment system is functional but not impressive.,Neutral,5,CUST5053,Service
+FB00382,2024-06-19 15:25:00,social_media,The checkout process is amazing. Makes my life so much easier.,Positive,10,CUST4869,Service
+FB00383,2024-02-01 20:16:00,survey,I'm thoroughly impressed with the reporting feature. Works flawlessly!,Positive,9,CUST3248,Electronics
+FB00384,2024-07-14 16:43:00,social_media,It's a decent monitor. Does the job reasonably well.,Neutral,6,CUST6395,Accessories
+FB00385,2024-10-04 04:13:00,social_media,Poor quality product. Broke within 6 weeks of use.,Negative,2,CUST9582,Software
+FB00386,2024-08-08 04:41:00,chat,Product stopped working after a week. No refund offered.,Negative,1,CUST6203,Software
+FB00387,2024-01-16 10:56:00,social_media,Brilliant product! Exactly as described and even better.,Positive,10,CUST3489,Software
+FB00388,2024-02-24 04:11:00,email,Excellent service! The keyboard exceeded my expectations. Highly recommend!,Positive,10,CUST6886,Electronics
+FB00389,2024-09-01 04:32:00,survey,It's a decent software subscription. Does the job reasonably well.,Neutral,6,CUST3253,Software
+FB00390,2024-04-08 07:02:00,chat,Brilliant product! Exactly as described and even better.,Positive,10,CUST4351,Electronics
+FB00391,2024-03-31 14:55:00,survey,Absolutely love it! Best software subscription I've ever used.,,9,CUST1685,Accessories
+FB00392,2024-06-09 12:39:00,review_site,Product stopped working after 6 weeks. No refund offered.,Negative,1,CUST2791,Accessories
+FB00393,2024-08-21 01:56:00,review_site,The reporting feature is poorly designed and difficult to use.,Negative,1,CUST7347,Electronics
+FB00394,2024-04-07 09:28:00,review_site,It's an okay product. Some features work better than others.,Neutral,6,CUST1893,Software
+FB00395,2024-08-25 20:28:00,survey,Customer service was unhelpful and rude. Won't be buying again.,Negative,2,CUST7775,Service
+FB00396,2024-08-18 00:11:00,email,HORRIBLE EXPERIENCE. PRODUCT ARRIVED BROKEN AND DIRTY.,Negative,1,CUST2870,Accessories
+FB00397,2024-07-04 02:33:00,chat,It's an okay product. Some features work better than others.,Neutral,5,CUST6491,Software
+FB00398,2024-03-24 04:11:00,social_media,Average experience. The app integration works but could be better.,Neutral,6,CUST3960,Electronics
+FB00399,2024-03-08 06:00:00,review_site,Absolutely love it! Best keyboard I've ever used.,Positive,9,CUST1094,Accessories
+FB00400,2024-05-01 06:37:00,review_site,THE ADAPTER IS NOTHING LIKE THE DESCRIPTION. FALSE ADVERTISING!,Negative,3,CUST4401,Electronics
+FB00401,2024-04-04 04:03:00,social_media,Fantastic experience from start to finish.,Positive,10,CUST6424,Electronics
+FB00402,2024-01-26 03:26:00,survey,Worst purchase ever. The camera is completely useless.,Negative,2,CUST6901,Electronics
+FB00403,2024-02-17 09:20:00,social_media,Average customer service. Got my issue resolved eventually.,Neutral,5,CUST8713,Software
+FB00404,2024-03-03 22:55:00,review_site,Received damaged product. Return process is a nightmare.,Negative,2,CUST1953,Electronics
+FB00405,2024-10-19 23:40:00,survey,Extremely disappointed. Won't recommend to anyone.,Negative,3,CUST6185,Service
+FB00406,2024-09-26 18:39:00,survey,Average customer service. Got my issue resolved eventually.,Neutral,6,CUST3947,Software
+FB00407,2024-05-28 06:00:00,chat,Love the laptop! It's exactly what I was looking for.,Positive,10,CUST7793,Accessories
+FB00408,2024-01-24 10:22:00,social_media,Awful service. Had to wait 6 weeks for a response.,Negative,3,CUST2111,Service
+FB00409,2024-06-02 16:35:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST1477,Software
+FB00410,2024-04-09 10:53:00,chat,The software subscription is acceptable. Does what it's supposed to do.,Neutral,,CUST8546,Service
+FB00411,2024-08-24 13:59:00,review_site,Very disappointed with the quality. Not worth the price.,Negative,3,CUST9779,Electronics
+FB00412,2024-04-16 18:43:00,social_media,The charger quality is top-notch. Highly recommended!,Positive,8,CUST7147,Software
+FB00413,2024-10-19 19:24:00,survey,The app integration is amazing. Makes my life so much easier.,Positive,9,CUST2422,Accessories
+FB00414,2024-05-01 11:28:00,email,Standard quality. Similar to other speaker in the market.,Neutral,6,CUST4311,Electronics
+FB00415,2024-08-15 16:01:00,review_site,Product quality is moderate. Neither good nor bad.,Neutral,6,CUST6084,Service
+FB00416,2024-03-14 03:52:00,review_site,Received the order in 2 days. Everything was in order.,Neutral,7,CUST2897,Electronics
+FB00417,2024-06-08 01:43:00,review_site,Absolutely love it! Best headphones I've ever used.,Positive,8,CUST6119,Electronics
+FB00418,2024-10-22 09:40:00,social_media,Impressed with the product quality. Worth every penny!,Positive,10,CUST8227,Electronics
+FB00419,2024-05-19 04:10:00,chat,Received damaged product. Return process is a nightmare.,Negative,1,CUST9888,Service
+FB00420,2024-10-08 10:17:00,email,Poor quality product... Broke within 3 weeks of use...,,,CUST3131,Electronics
+FB00421,2024-08-29 21:03:00,review_site,"It's fine. Not great, not terrible. Just average.",Neutral,5,CUST8304,Service
+FB00422,2024-06-08 10:52:00,survey,Impressed with the product quality. Worth every penny!,Positive,,CUST2593,Accessories
+FB00423,2024-06-07 21:41:00,chat,Horrible experience. Product arrived broken and dirty.    ,Negative,,CUST6412,Service
+FB00424,2024-08-20 15:01:00,social_media,Outstanding customer support. They resolved my issue in 3 hours.,Positive,8,CUST6711,Software
+FB00425,2024-09-17 03:25:00,survey,The reporting feature doesn't work as advertised... Waste of money...,Negative,4,CUST7773,Software
+FB00426,2024-05-04 17:10:00,review_site,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST8063,Accessories
+FB00427,2024-10-17 10:34:00,review_site,Best purchase I've made this year. camera is fantastic!,Positive,8,CUST8584,Service
+FB00428,2024-10-11 03:52:00,social_media,Exceptional service... The team went above and beyond...,Positive,9,CUST9098,Electronics
+FB00429,2024-02-16 06:52:00,review_site,Poor quality product. Broke within 3 weeks of use.,Negative,4,CUST5775,Accessories
+FB00430,2024-10-22 14:12:00,social_media,The app integration is functional but not impressive.,Neutral,7,CUST8122,Service
+FB00431,2024-02-15 18:00:00,social_media,Very poor quality. The search function is practically unusable.,Negative,1,CUST9992,Electronics
+FB00432,2024-01-01 22:35:00,review_site,Average customer service. Got my issue resolved eventually.,Neutral,7,CUST7459,Service
+FB00433,2024-07-14 12:24:00,chat,Completely dissatisfied. sound quality doesn't work properly.,Negative,2,CUST7301,Service
+FB00434,2024-08-01 04:18:00,survey,Great quality and fast delivery. Will definitely order again!,Positive,8,CUST8155,Software
+FB00435,2024-02-13 04:41:00,survey,Brilliant product! Exactly as described and even better.,Positive,10,CUST8373,Accessories
+FB00436,2024-06-30 07:11:00,survey,The notification system is adequate for my needs.,Neutral,6,CUST9948,Service
+FB00437,2024-01-18 01:36:00,email,Very pleased with the purchase. charger is excellent quality.,Positive,10,CUST3327,Service
+FB00438,2024-08-26 16:05:00,email,Received the order in 5 days. Everything was in order.,Neutral,7,CUST9834,Service
+FB00439,2024-01-28 10:34:00,social_media,Excellent service! The software subscription exceeded my expectations. Highly recommend!,Positive,,CUST7897,Service
+FB00440,2024-05-30 09:10:00,review_site,Very disappointed with the quality. Not worth the price.,Negative,2,CUST1845,Service
+FB00441,2024-01-14 09:31:00,social_media,Outstanding customer support. They resolved my issue in a week.,,9,CUST3171,Service
+FB00442,2024-05-20 08:00:00,social_media,Love the camera! It's exactly what I was looking for.,Positive,8,CUST4869,Accessories
+FB00443,2024-04-02 16:55:00,survey,I'm very satisfied with my purchase. The design works perfectly.,Positive,8,CUST7765,Accessories
+FB00444,2024-05-01 21:28:00,email,Delivery took 2 days which is acceptable.,Neutral,,CUST3745,Accessories
+FB00445,2024-07-23 15:19:00,survey,The app is nothing like the description. False advertising!,Negative,,CUST5302,Software
+FB00446,2024-09-28 13:00:00,email,Very frustrating experience. The adapter constantly malfunctions.,Negative,1,CUST9704,Service
+FB00447,2024-08-09 19:58:00,review_site,Received damaged product. Return process is a nightmare.,Negative,3,CUST7408,Accessories
+FB00448,2024-05-03 23:43:00,social_media,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST9972,Electronics
+FB00449,2024-01-05 02:00:00,chat,Completely dissatisfied. dashboard doesn't work properly.,Negative,3,CUST5641,Service
+FB00450,2024-04-08 01:01:00,review_site,Absolutely love it! Best headphones I've ever used.,Positive,8,CUST2995,Electronics
+FB00451,2024-02-14 19:08:00,social_media,I'm thoroughly impressed with the camera quality. Works flawlessly!,Positive,9,CUST8650,Electronics
+FB00452,2024-08-20 08:49:00,email,Brilliant product! Exactly as described and even better.,Positive,9,CUST7271,Accessories
+FB00453,2024-06-19 01:16:00,review_site,Customer service team was incredibly helpful and friendly.,Positive,8,CUST7432,Software
+FB00454,2024-09-08 03:09:00,social_media,The stand is functional. Nothing to write home about.,Neutral,6,CUST2692,Electronics
+FB00455,2024-02-07 02:36:00,social_media,Received damaged product. Return process is a nightmare.!!!,Negative,4,CUST3483,Service
+FB00456,2024-07-19 18:00:00,review_site,Extremely disappointed. Won't recommend to anyone.,Negative,1,CUST4700,Electronics
+FB00457,2024-07-15 22:52:00,survey,Very pleased with the purchase. tablet is excellent quality.,Positive,9,CUST1904,Electronics
+FB00458,2024-07-06 17:54:00,review_site,The headphones quality is top-notch. Highly recommended!,Positive,8,CUST1644,Accessories
+FB00459,2024-04-07 09:44:00,email,I'M THOROUGHLY IMPRESSED WITH THE CHECKOUT PROCESS. WORKS FLAWLESSLY!,Positive,8,CUST4163,Electronics
+FB00460,2024-05-02 15:24:00,email,Outstanding customer support. They resolved my issue in 5 days.,Positive,9,CUST1606,Service
+FB00461,2024-01-29 10:50:00,review_site,I'm very satisfied with my purchase. The build quality works perfectly.,Positive,10,CUST8509,Software
+FB00462,2024-10-23 07:59:00,review_site,"Product is as described. No complaints, no praises.",Neutral,6,CUST1750,Software
+FB00463,2024-03-07 00:11:00,email,Average experience. The build quality works but could be better.,Neutral,7,CUST2742,Electronics
+FB00464,2024-09-11 19:51:00,social_media,Very poor quality. The design is practically unusable.,Negative,4,CUST2979,Software
+FB00465,2024-06-13 06:48:00,chat,VERY DISAPPOINTED WITH THE QUALITY. NOT WORTH THE PRICE.,Negative,4,CUST7060,Software
+FB00466,2024-08-12 07:59:00,review_site,Satisfactory experience overall. Could be improved.,Neutral,7,CUST7162,Software
+FB00467,2024-01-09 15:05:00,survey,Terrible experience. The laptop stopped working after a week.,Negative,3,CUST8798,Software
+FB00468,2024-04-15 04:40:00,review_site,Received damaged product. Return process is a nightmare.,Negative,2,CUST1616,Software
+FB00469,2024-09-12 19:05:00,email,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST9686,Electronics
+FB00470,2024-07-04 17:32:00,survey,BEST PURCHASE I'VE MADE THIS YEAR. ADAPTER IS FANTASTIC!,Positive,10,CUST9151,Software
+FB00471,2024-03-22 21:59:00,social_media,Very disappointed with the quality. Not worth the price.,Negative,,CUST8424,Electronics
+FB00472,2024-02-23 23:03:00,email,Awful service. Had to wait 2 days for a response.,Negative,1,CUST4855,Accessories
+FB00473,2024-10-23 10:26:00,chat,Delivery was delayed by a week. No communication from the company.,Negative,1,CUST7759,Software
+FB00474,2024-07-11 07:04:00,chat,Product quality is moderate. Neither good nor bad.,Neutral,5,CUST8454,Software
+FB00475,2024-07-17 11:08:00,email,No strong feelings either way. It's just a speaker.,Neutral,5,CUST1977,Service
+FB00476,2024-03-10 03:54:00,social_media,No strong feelings either way. It's just a adapter.,Neutral,5,CUST3568,Software
+FB00477,2024-10-22 17:54:00,review_site,Best purchase I've made this year. headphones is fantastic!,Positive,8,CUST8757,Accessories
+FB00478,2024-05-22 00:46:00,review_site,Brilliant product! Exactly as described and even better.,Positive,8,CUST3440,Electronics
+FB00479,2024-08-01 01:02:00,email,Product quality is moderate. Neither good nor bad.,Neutral,6,CUST8412,Accessories
+FB00480,2024-05-03 02:35:00,email,Terrible experience. The stand stopped working after 3 weeks.,Negative,2,CUST1260,Accessories
+FB00481,2024-06-05 05:45:00,survey,Exceptional service. The team went above and beyond.,,8,CUST4030,Service
+FB00482,2024-08-25 22:40:00,survey,Excellent service! The headphones exceeded my expectations. Highly recommend!,Positive,9,CUST5420,Software
+FB00483,2024-02-11 19:56:00,email,The smartphone quality is top-notch. Highly recommended!,Positive,8,CUST7274,Service
+FB00484,2024-08-26 19:02:00,review_site,Fantastic experience from start to finish.,Positive,8,CUST4354,Software
+FB00485,2024-06-20 07:34:00,review_site,The sound quality doesn't work as advertised. Waste of money.,Negative,3,CUST7929,Service
+FB00486,2024-01-28 02:23:00,survey,Customer support is non-existent. No one responds to emails.,Negative,1,CUST9714,Service
+FB00487,2024-08-19 19:23:00,email,"Product is as described. No complaints, no praises.   ",Neutral,5,CUST3699,Service
+FB00488,2024-02-27 22:09:00,social_media,Very pleased with the purchase. smartwatch is excellent quality.,Positive,8,CUST7824,Software
+FB00489,2024-08-30 11:26:00,social_media,No strong feelings either way... It's just a laptop...,Neutral,7,CUST7745,Service
+FB00490,2024-06-16 15:37:00,social_media,Extremely disappointed. Won't recommend to anyone.,Negative,2,CUST3813,Service
+FB00491,2024-04-26 15:23:00,review_site,Very frustrating experience. The smartphone constantly malfunctions.,Negative,2,CUST3634,Service
+FB00492,2024-04-03 05:53:00,survey,Great quality and fast delivery... Will definitely order again!,Positive,8,CUST5266,Service
+FB00493,2024-04-04 06:35:00,review_site,Very disappointed with the quality. Not worth the price.,Negative,2,CUST5940,Electronics
+FB00494,2024-01-13 12:59:00,social_media,The smartwatch is nothing like the description. False advertising!,Negative,3,CUST8764,Service
+FB00495,2024-10-20 21:09:00,chat,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST2914,Service
+FB00496,2024-01-13 12:39:00,chat,Best purchase I've made this year. adapter is fantastic!,Positive,10,CUST9625,Software
+FB00497,2024-05-22 06:01:00,review_site,"Product is as described. No complaints, no praises.",Neutral,5,CUST7462,Software
+FB00498,2024-09-08 10:38:00,survey,It's a decent cloud service. Does the job reasonably well.,Neutral,5,CUST7056,Accessories
+FB00499,2024-07-09 00:18:00,chat,Fantastic experience from start to finish.,Positive,8,CUST8278,Accessories
+FB00500,2024-08-14 09:10:00,chat,The performance is adequate for my needs.,Neutral,5,CUST5968,Accessories
+FB00501,2024-09-25 10:04:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,9,CUST3865,Accessories
+FB00502,2024-10-17 04:12:00,review_site,Worst purchase ever. The case is completely useless.,Negative,3,CUST5979,Accessories
+FB00503,2024-10-13 23:29:00,survey,Decent product for the price. Has its pros and cons.,Neutral,7,CUST3034,Service
+FB00504,2024-08-01 05:31:00,review_site,The build quality is poorly designed and difficult to use.,Negative,1,CUST6927,Accessories
+FB00505,2024-10-16 13:55:00,email,Customer service team was incredibly helpful and friendly.,Positive,10,CUST5252,Software
+FB00506,2024-10-24 01:09:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST7873,Service
+FB00507,2024-01-25 09:18:00,email,Extremely disappointed. Won't recommend to anyone.,Negative,2,CUST3738,Service
+FB00508,2024-06-10 21:51:00,chat,Very frustrating experience. The keyboard constantly malfunctions.,Negative,3,CUST1211,Software
+FB00509,2024-09-22 09:23:00,chat,Product quality is moderate... Neither good nor bad...,Neutral,,CUST9612,Electronics
+FB00510,2024-08-01 14:58:00,social_media,Outstanding customer support. They resolved my issue in 2 days.,Positive,9,CUST3277,Accessories
+FB00511,2024-09-24 10:11:00,chat,STANDARD QUALITY. SIMILAR TO OTHER LAPTOP IN THE MARKET.,Neutral,6,CUST4438,Software
+FB00512,2024-02-10 13:44:00,chat,Love the headphones! It's exactly what I was looking for.,Positive,8,CUST2766,Electronics
+FB00513,2024-09-19 18:03:00,review_site,The tablet is nothing like the description. False advertising!!!!,Negative,1,CUST4365,Software
+FB00514,2024-04-04 21:22:00,social_media,Terrible experience. The headphones stopped working after 2 months.,Negative,3,CUST3630,Software
+FB00515,2024-09-15 18:04:00,social_media,"It's fine. Not great, not terrible. Just average.",Neutral,5,CUST3814,Electronics
+FB00516,2024-02-20 06:58:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,1,CUST6813,Accessories
+FB00517,2024-08-05 06:32:00,survey,The build quality is poorly designed and difficult to use...,Negative,,CUST6918,Service
+FB00518,2024-10-12 23:02:00,review_site,Outstanding customer support. They resolved my issue in a week.,Positive,9,CUST6111,Accessories
+FB00519,2024-04-25 17:26:00,social_media,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST3937,Electronics
+FB00520,2024-09-08 21:06:00,chat,The adapter quality is subpar. Feels cheap and flimsy.,Negative,1,CUST7468,Accessories
+FB00521,2024-02-22 23:59:00,survey,Delivery took a month which is acceptable.,Neutral,7,CUST3011,Software
+FB00522,2024-08-05 23:31:00,survey,Received damaged product. Return process is a nightmare.,Negative,3,CUST7626,Accessories
+FB00523,2024-09-18 08:09:00,chat,Exceptional service. The team went above and beyond.,Positive,8,CUST1486,Electronics
+FB00524,2024-01-28 02:31:00,social_media,Excellent service! The camera exceeded my expectations. Highly recommend!,Positive,8,CUST2578,Electronics
+FB00525,2024-09-23 15:50:00,social_media,No strong feelings either way. It's just a speaker.,Neutral,7,CUST9887,Service
+FB00526,2024-10-03 17:01:00,survey,Very disappointed with the quality. Not worth the price.,Negative,4,CUST8531,Electronics
+FB00527,2024-01-17 05:35:00,review_site,  Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST9037,Accessories
+FB00528,2024-08-31 17:54:00,survey,The user interface is amazing. Makes my life so much easier.,Positive,10,CUST6779,Service
+FB00529,2024-06-13 01:01:00,review_site,Outstanding quality and quick shipping. Five stars!,Positive,10,CUST1440,Service
+FB00530,2024-07-13 03:27:00,social_media,CUSTOMER SUPPORT IS NON-EXISTENT. NO ONE RESPONDS TO EMAILS.,Negative,2,CUST2391,Electronics
+FB00531,2024-06-05 03:21:00,survey,The reporting feature is amazing... Makes my life so much easier...,Positive,10,CUST5368,Electronics
+FB00532,2024-08-28 18:01:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST4373,Service
+FB00533,2024-09-11 16:51:00,survey,The camera is acceptable. Does what it's supposed to do.,Neutral,5,CUST2234,Software
+FB00534,2024-05-27 08:03:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST2552,Service
+FB00535,2024-05-19 02:36:00,social_media,Great value for money. Couldn't be happier!,Positive,8,CUST9268,Service
+FB00536,2024-08-09 21:34:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST3958,Electronics
+FB00537,2024-09-21 05:36:00,review_site,Very pleased with the purchase. speaker is excellent quality.,Positive,10,CUST8106,Electronics
+FB00538,2024-09-24 06:23:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,3,CUST7721,Service
+FB00539,2024-02-02 20:13:00,review_site,The app integration is adequate for my needs.,,7,CUST4868,Accessories
+FB00540,2024-05-02 03:09:00,survey,Impressed with the product quality. Worth every penny!,Positive,10,CUST7914,Electronics
+FB00541,2024-04-13 05:17:00,email,The laptop meets basic expectations. Nothing more.,Neutral,5,CUST8960,Electronics
+FB00542,2024-01-29 02:20:00,email,Absolutely love it! Best mouse I've ever used.,Positive,10,CUST7502,Software
+FB00543,2024-04-30 03:36:00,social_media,Great value for money. Couldn't be happier!,Positive,10,CUST9133,Electronics
+FB00544,2024-05-01 19:07:00,chat,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST2750,Software
+FB00545,2024-04-19 08:28:00,email,Brilliant product! Exactly as described and even better.,Positive,10,CUST6185,Accessories
+FB00546,2024-08-31 21:15:00,email,Customer service team was incredibly helpful and friendly.,Positive,9,CUST1570,Electronics
+FB00547,2024-05-02 08:35:00,email,  The mouse quality is subpar. Feels cheap and flimsy.,Negative,4,CUST7438,Service
+FB00548,2024-06-03 02:59:00,social_media,Decent product for the price. Has its pros and cons.,Neutral,7,CUST7656,Electronics
+FB00549,2024-05-20 02:52:00,chat,Very pleased with the purchase. software subscription is excellent quality.,Positive,8,CUST5275,Electronics
+FB00550,2024-06-29 13:38:00,chat,The payment system exceeded all my expectations. Love it!,Positive,10,CUST8264,Software
+FB00551,2024-01-02 12:12:00,chat,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST7722,Service
+FB00552,2024-08-19 15:55:00,social_media,Poor quality product. Broke within 6 weeks of use.,Negative,3,CUST4254,Electronics
+FB00553,2024-07-31 11:11:00,review_site,I'm thoroughly impressed with the connectivity. Works flawlessly!,Positive,10,CUST4747,Electronics
+FB00554,2024-08-24 06:16:00,chat,Delivery took 2 weeks which is acceptable.,Neutral,6,CUST2459,Service
+FB00555,2024-03-28 18:07:00,email,Terrible experience. The cloud service stopped working after 5 days.,Negative,4,CUST4677,Software
+FB00556,2024-04-07 08:18:00,chat,Very pleased with the purchase. case is excellent quality.,Positive,10,CUST5636,Software
+FB00557,2024-08-02 05:26:00,chat,Poor quality product. Broke within 2 months of use.,Negative,4,CUST7056,Accessories
+FB00558,2024-02-13 00:30:00,survey,Poor quality product. Broke within 6 weeks of use.,Negative,4,CUST5198,Electronics
+FB00559,2024-02-18 17:03:00,review_site,I'm very satisfied with my purchase. The connectivity works perfectly.,Positive,10,CUST1745,Electronics
+FB00560,2024-05-09 16:39:00,review_site,The mouse quality is subpar. Feels cheap and flimsy.,Negative,1,CUST3938,Service
+FB00561,2024-03-27 16:31:00,survey,The adapter is acceptable. Does what it's supposed to do.,Neutral,7,CUST3323,Service
+FB00562,2024-02-29 10:02:00,social_media,The software subscription meets basic expectations. Nothing more.,Neutral,,CUST5321,Service
+FB00563,2024-08-11 05:20:00,email,Very pleased with the purchase. smartwatch is excellent quality.,Positive,9,CUST4095,Software
+FB00564,2024-01-28 07:11:00,email,I'm very satisfied with my purchase. The screen works perfectly.,Positive,9,CUST9108,Electronics
+FB00565,2024-08-14 11:45:00,email,The software subscription is functional. Nothing to write home about.!!!,Neutral,6,CUST4337,Service
+FB00566,2024-04-02 05:47:00,review_site,Received the order in 2 weeks. Everything was in order.,Neutral,5,CUST3958,Accessories
+FB00567,2024-02-09 07:49:00,email,Very pleased with the purchase. tablet is excellent quality.,Positive,10,CUST7458,Service
+FB00568,2024-02-24 10:09:00,social_media,Excellent service! The headphones exceeded my expectations. Highly recommend!,Positive,10,CUST1095,Service
+FB00569,2024-01-23 20:39:00,social_media,Exceptional service. The team went above and beyond.,Positive,10,CUST6294,Electronics
+FB00570,2024-02-06 17:38:00,email,It's an okay product. Some features work better than others.,Neutral,6,CUST1336,Software
+FB00571,2024-03-24 12:49:00,social_media,I'm thoroughly impressed with the performance. Works flawlessly!,Positive,9,CUST3151,Service
+FB00572,2024-02-19 11:32:00,review_site,Impressed with the product quality. Worth every penny!,Positive,10,CUST7931,Electronics
+FB00573,2024-08-04 11:39:00,chat,  The mobile app is amazing. Makes my life so much easier.,Positive,10,CUST3540,Accessories
+FB00574,2024-09-26 20:41:00,social_media,Great value for money. Couldn't be happier!,,9,CUST3434,Software
+FB00575,2024-06-02 07:33:00,review_site,The user interface is adequate for my needs...,Neutral,5,CUST7961,Accessories
+FB00576,2024-02-18 14:42:00,email,Satisfactory experience overall. Could be improved.,Neutral,7,CUST2866,Accessories
+FB00577,2024-04-01 05:53:00,social_media,I'm thoroughly impressed with the design. Works flawlessly!,Positive,9,CUST8454,Accessories
+FB00578,2024-05-15 10:58:00,email,Worst purchase ever. The speaker is completely useless.,Negative,3,CUST8107,Electronics
+FB00579,2024-01-03 12:07:00,review_site,The camera is okay. Nothing special but does the job.,Neutral,7,CUST8974,Service
+FB00580,2024-07-03 22:43:00,chat,It's an okay product. Some features work better than others.!!!,Neutral,5,CUST1439,Software
+FB00581,2024-09-03 20:09:00,survey,BEST PURCHASE I'VE MADE THIS YEAR. STAND IS FANTASTIC!,Positive,9,CUST1357,Electronics
+FB00582,2024-03-26 04:47:00,chat,Exceptional service. The team went above and beyond.,Positive,10,CUST4298,Service
+FB00583,2024-10-18 12:03:00,survey,The laptop quality is top-notch. Highly recommended!,Positive,9,CUST9121,Service
+FB00584,2024-01-19 15:25:00,email,Very pleased with the purchase. cloud service is excellent quality.,Positive,10,CUST7914,Service
+FB00585,2024-10-10 02:17:00,social_media,The build quality is adequate for my needs.,Neutral,,CUST8345,Accessories
+FB00586,2024-01-11 05:18:00,review_site,The checkout process is functional but not impressive.,Neutral,5,CUST6556,Accessories
+FB00587,2024-03-08 09:46:00,review_site,It's an okay product. Some features work better than others.,Neutral,5,CUST4394,Service
+FB00588,2024-02-14 21:30:00,survey,The camera meets basic expectations. Nothing more.,Neutral,5,CUST9089,Service
+FB00589,2024-04-30 06:35:00,chat,Very disappointed with the quality. Not worth the price.,Negative,2,CUST9248,Electronics
+FB00590,2024-02-02 10:27:00,social_media,The build quality doesn't work as advertised. Waste of money.,Negative,3,CUST6820,Electronics
+FB00591,2024-10-12 08:57:00,survey,The cloud service meets basic expectations. Nothing more.,Neutral,6,CUST2817,Electronics
+FB00592,2024-02-22 17:02:00,social_media,Received the order in 6 weeks. Everything was in order.   ,Neutral,5,CUST8233,Accessories
+FB00593,2024-02-20 04:41:00,survey,Fantastic experience from start to finish.,Positive,9,CUST1107,Software
+FB00594,2024-08-30 10:18:00,social_media,Great value for money. Couldn't be happier!,Positive,9,CUST5021,Software
+FB00595,2024-09-28 13:50:00,review_site,Best purchase I've made this year. smartwatch is fantastic!,Positive,9,CUST6927,Electronics
+FB00596,2024-08-14 04:49:00,chat,Terrible experience. The cloud service stopped working after a week.,Negative,4,CUST8111,Electronics
+FB00597,2024-07-20 01:42:00,survey,Poor quality product. Broke within 6 weeks of use.,Negative,3,CUST7586,Service
+FB00598,2024-06-09 11:00:00,review_site,Received damaged product. Return process is a nightmare.,Negative,2,CUST8244,Service
+FB00599,2024-07-26 06:56:00,review_site,Very frustrating experience. The headphones constantly malfunctions.,Negative,2,CUST9860,Service
+FB00600,2024-04-19 02:32:00,email,The dashboard exceeded all my expectations. Love it!,Positive,8,CUST1456,Service
+FB00601,2024-05-03 09:46:00,review_site,Brilliant product! Exactly as described and even better.,Positive,9,CUST6807,Electronics
+FB00602,2024-01-25 20:07:00,review_site,No strong feelings either way. It's just a mouse.,Neutral,5,CUST9737,Software
+FB00603,2024-06-28 09:18:00,social_media,Satisfactory experience overall. Could be improved.,Neutral,5,CUST9461,Software
+FB00604,2024-07-03 14:06:00,chat,GREAT QUALITY AND FAST DELIVERY. WILL DEFINITELY ORDER AGAIN!,Positive,9,CUST8309,Electronics
+FB00605,2024-07-08 21:33:00,review_site,I'm thoroughly impressed with the reporting feature. Works flawlessly!,Positive,9,CUST9172,Accessories
+FB00606,2024-08-13 22:59:00,survey,The stand is nothing like the description. False advertising!,Negative,4,CUST3119,Electronics
+FB00607,2024-04-18 14:30:00,review_site,I'm very satisfied with my purchase. The reporting feature works perfectly.,Positive,8,CUST7694,Electronics
+FB00608,2024-03-02 11:36:00,social_media,Very frustrating experience. The smartphone constantly malfunctions.    ,Negative,3,CUST8961,Electronics
+FB00609,2024-03-14 04:50:00,chat,Satisfactory experience overall. Could be improved.,Neutral,5,CUST9008,Electronics
+FB00610,2024-03-03 17:22:00,survey,Outstanding customer support. They resolved my issue in 5 days.,,10,CUST6534,Accessories
+FB00611,2024-08-31 23:53:00,survey,Very poor quality. The performance is practically unusable.,Negative,4,CUST3440,Service
+FB00612,2024-02-15 19:42:00,review_site,Very poor quality. The search function is practically unusable.,Negative,,CUST1750,Accessories
+FB00613,2024-05-22 20:05:00,review_site,Delivery took 10 days which is acceptable.,Neutral,7,CUST2395,Software
+FB00614,2024-10-04 18:48:00,email,Very disappointed with the quality. Not worth the price.,Negative,1,CUST9713,Software
+FB00615,2024-01-10 08:50:00,social_media,Impressed with the product quality. Worth every penny!,Positive,10,CUST7583,Electronics
+FB00616,2024-09-08 00:21:00,survey,Brilliant product! Exactly as described and even better.,Positive,9,CUST5213,Electronics
+FB00617,2024-02-28 03:34:00,chat,The performance is amazing. Makes my life so much easier.,Positive,8,CUST6026,Accessories
+FB00618,2024-03-27 01:39:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,1,CUST3334,Accessories
+FB00619,2024-06-14 08:24:00,survey,The sound quality doesn't work as advertised. Waste of money.,,2,CUST9333,Accessories
+FB00620,2024-02-28 08:03:00,chat,  The adapter is acceptable. Does what it's supposed to do.,Neutral,7,CUST1305,Service
+FB00621,2024-10-10 18:43:00,review_site,Love the monitor! It's exactly what I was looking for.,Positive,9,CUST7664,Accessories
+FB00622,2024-02-12 20:32:00,review_site,Delivery was delayed by 10 days. No communication from the company.,Negative,,CUST7942,Accessories
+FB00623,2024-01-22 00:52:00,social_media,Exceptional service. The team went above and beyond.     ,Positive,10,CUST7228,Service
+FB00624,2024-04-18 18:53:00,email,Received the order in 3 weeks. Everything was in order.,Neutral,7,CUST5925,Electronics
+FB00625,2024-07-21 22:07:00,social_media,The app meets basic expectations. Nothing more.,Neutral,7,CUST6613,Service
+FB00626,2024-08-19 08:15:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST3190,Electronics
+FB00627,2024-08-31 00:57:00,survey,Excellent service! The camera exceeded my expectations. Highly recommend!,Positive,10,CUST7435,Electronics
+FB00628,2024-02-09 17:01:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,3,CUST3903,Electronics
+FB00629,2024-03-04 14:23:00,social_media,Impressed with the product quality. Worth every penny!,Positive,9,CUST4137,Electronics
+FB00630,2024-06-04 22:14:00,review_site,Decent product for the price. Has its pros and cons.,Neutral,7,CUST4425,Electronics
+FB00631,2024-04-10 20:25:00,review_site,The dashboard doesn't work as advertised. Waste of money.,Negative,2,CUST3875,Electronics
+FB00632,2024-03-06 23:04:00,chat,The keyboard meets basic expectations. Nothing more.,Neutral,6,CUST1378,Service
+FB00633,2024-10-13 14:00:00,social_media,Brilliant product! Exactly as described and even better.,Positive,9,CUST2994,Accessories
+FB00634,2024-09-10 11:33:00,social_media,Very disappointed with the quality. Not worth the price.,Negative,4,CUST1084,Accessories
+FB00635,2024-04-09 10:05:00,chat,Outstanding quality and quick shipping. Five stars!,Positive,,CUST3694,Service
+FB00636,2024-06-08 02:40:00,social_media,"It's fine. Not great, not terrible. Just average.",Neutral,7,CUST5102,Software
+FB00637,2024-02-25 15:15:00,review_site,The smartphone is acceptable. Does what it's supposed to do.,Neutral,5,CUST8184,Electronics
+FB00638,2024-08-16 18:07:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST2015,Accessories
+FB00639,2024-01-29 09:39:00,survey,Completely dissatisfied. build quality doesn't work properly.  ,Negative,4,CUST2570,Accessories
+FB00640,2024-04-29 19:50:00,review_site,Very poor quality. The payment system is practically unusable.,Negative,4,CUST2659,Service
+FB00641,2024-01-14 14:33:00,review_site,The warranty plan quality is top-notch... Highly recommended!,Positive,8,CUST3064,Service
+FB00642,2024-06-30 13:30:00,social_media,It's a decent adapter. Does the job reasonably well.!!!,Neutral,5,CUST8140,Service
+FB00643,2024-06-08 18:56:00,social_media,The performance exceeded all my expectations. Love it!,Positive,9,CUST7042,Electronics
+FB00644,2024-09-22 18:42:00,email,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST7915,Service
+FB00645,2024-04-10 06:40:00,survey,Impressed with the product quality. Worth every penny!,Positive,10,CUST6425,Service
+FB00646,2024-06-02 13:21:00,chat,The payment system is amazing. Makes my life so much easier.,Positive,8,CUST4772,Accessories
+FB00647,2024-04-19 07:30:00,social_media,The case is acceptable. Does what it's supposed to do.,Neutral,5,CUST1162,Electronics
+FB00648,2024-07-02 00:35:00,social_media,"It's fine. Not great, not terrible. Just average.",Neutral,7,CUST1719,Electronics
+FB00649,2024-04-11 06:18:00,chat,The screen is amazing. Makes my life so much easier.,Positive,10,CUST3925,Software
+FB00650,2024-01-12 05:53:00,social_media,Received damaged product. Return process is a nightmare.  ,Negative,2,CUST8474,Software
+FB00651,2024-07-08 11:42:00,review_site,WORST PURCHASE EVER. THE CLOUD SERVICE IS COMPLETELY USELESS.,Negative,2,CUST7196,Service
+FB00652,2024-06-11 19:27:00,social_media,The sound quality is poorly designed and difficult to use.,Negative,2,CUST5049,Electronics
+FB00653,2024-05-23 04:54:00,review_site,Great value for money. Couldn't be happier!,Positive,9,CUST2062,Software
+FB00654,2024-09-17 12:48:00,social_media,Great value for money. Couldn't be happier!,Positive,9,CUST9609,Accessories
+FB00655,2024-09-10 15:17:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST4840,Accessories
+FB00656,2024-04-21 09:27:00,chat,It's an okay product. Some features work better than others.,Neutral,5,CUST2376,Service
+FB00657,2024-08-15 16:22:00,survey,The user interface is poorly designed and difficult to use.,Negative,3,CUST8391,Accessories
+FB00658,2024-08-09 13:23:00,email,PRODUCT QUALITY IS MODERATE. NEITHER GOOD NOR BAD.,Neutral,6,CUST6883,Electronics
+FB00659,2024-05-30 16:32:00,review_site,Awful service. Had to wait a month for a response.  ,Negative,1,CUST4281,Service
+FB00660,2024-04-10 21:21:00,review_site,Received damaged product. Return process is a nightmare.,Negative,2,CUST5278,Electronics
+FB00661,2024-06-02 09:52:00,survey,Average customer service. Got my issue resolved eventually.,Neutral,5,CUST9399,Software
+FB00662,2024-07-22 07:14:00,survey,Impressed with the product quality. Worth every penny!,Positive,10,CUST8559,Service
+FB00663,2024-02-13 10:54:00,social_media,Delivery was delayed by a month. No communication from the company.,Negative,1,CUST3276,Software
+FB00664,2024-06-05 23:00:00,survey,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST9808,Service
+FB00665,2024-06-15 18:01:00,review_site,Satisfactory experience overall. Could be improved.,Neutral,6,CUST7404,Accessories
+FB00666,2024-04-14 12:04:00,chat,Awful service. Had to wait 5 days for a response.     ,Negative,1,CUST2709,Software
+FB00667,2024-01-17 22:38:00,chat,Very pleased with the purchase. laptop is excellent quality.     ,Positive,8,CUST5769,Electronics
+FB00668,2024-08-20 01:23:00,survey,Great value for money. Couldn't be happier!,Positive,9,CUST3572,Electronics
+FB00669,2024-03-07 17:26:00,survey,Very pleased with the purchase. headphones is excellent quality.   ,Positive,9,CUST3601,Service
+FB00670,2024-10-27 06:32:00,email,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST7541,Software
+FB00671,2024-09-26 10:58:00,email,Outstanding quality and quick shipping. Five stars!,Positive,,CUST5717,Accessories
+FB00672,2024-06-26 22:53:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST8501,Accessories
+FB00673,2024-04-03 22:36:00,social_media,The user interface doesn't work as advertised. Waste of money.,Negative,2,CUST9810,Service
+FB00674,2024-02-04 22:46:00,review_site,Delivery was delayed by 10 days. No communication from the company.!!!,Negative,1,CUST6341,Accessories
+FB00675,2024-08-18 05:16:00,survey,  The user interface is functional but not impressive.,Neutral,6,CUST4185,Accessories
+FB00676,2024-01-20 00:16:00,survey,"It's fine. Not great, not terrible. Just average.",Neutral,6,CUST2117,Electronics
+FB00677,2024-10-07 21:15:00,email,Exceptional service. The team went above and beyond.,Positive,8,CUST2646,Software
+FB00678,2024-05-30 03:34:00,social_media,It's an okay product. Some features work better than others.,Neutral,7,CUST3514,Accessories
+FB00679,2024-07-02 05:13:00,survey,Very disappointed with the quality. Not worth the price.,Negative,1,CUST6051,Accessories
+FB00680,2024-01-27 19:00:00,chat,Very disappointed with the quality. Not worth the price.,Negative,2,CUST2497,Electronics
+FB00681,2024-08-03 00:00:00,chat,The speaker quality is top-notch. Highly recommended!,Positive,8,CUST3736,Electronics
+FB00682,2024-07-31 16:06:00,review_site,The router is acceptable. Does what it's supposed to do.,Neutral,5,CUST7472,Accessories
+FB00683,2024-03-02 07:13:00,chat,"It's fine. Not great, not terrible. Just average.!!!",Neutral,6,CUST8516,Software
+FB00684,2024-02-03 21:52:00,social_media,Customer service team was incredibly helpful and friendly.,Positive,,CUST9185,Electronics
+FB00685,2024-10-01 18:10:00,chat,It works as intended. No major issues so far.,Neutral,7,CUST6440,Software
+FB00686,2024-06-11 21:30:00,survey,Outstanding customer support. They resolved my issue in 2 weeks.,Positive,9,CUST9372,Software
+FB00687,2024-09-14 18:45:00,social_media,Terrible experience. The monitor stopped working after 2 weeks.,Negative,1,CUST4873,Accessories
+FB00688,2024-05-04 19:05:00,survey,Very disappointed with the quality. Not worth the price.,Negative,2,CUST4348,Electronics
+FB00689,2024-05-01 23:38:00,review_site,Exceptional service. The team went above and beyond.,Positive,8,CUST7797,Service
+FB00690,2024-01-13 07:54:00,chat,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST7250,Service
+FB00691,2024-04-03 14:40:00,chat,Terrible experience. The headphones stopped working after a week.,Negative,1,CUST4345,Software
+FB00692,2024-02-16 05:37:00,chat,The speaker is functional. Nothing to write home about.     ,Neutral,5,CUST5012,Accessories
+FB00693,2024-03-31 19:15:00,email,Standard quality. Similar to other mouse in the market.,Neutral,6,CUST6891,Accessories
+FB00694,2024-07-12 05:30:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST1324,Accessories
+FB00695,2024-08-06 02:48:00,survey,Very frustrating experience. The app constantly malfunctions.,Negative,3,CUST8596,Service
+FB00696,2024-08-20 09:24:00,chat,THE SOFTWARE SUBSCRIPTION IS FUNCTIONAL. NOTHING TO WRITE HOME ABOUT.,Neutral,5,CUST1068,Electronics
+FB00697,2024-09-13 23:46:00,social_media,Fantastic experience from start to finish.,Positive,10,CUST7292,Accessories
+FB00698,2024-06-06 20:37:00,chat,Outstanding customer support. They resolved my issue in a week.,Positive,10,CUST4182,Accessories
+FB00699,2024-05-10 23:22:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,4,CUST4970,Accessories
+FB00700,2024-01-18 11:40:00,social_media,Terrible experience. The smartwatch stopped working after 2 weeks.,Negative,2,CUST5053,Software
+FB00701,2024-01-07 03:49:00,review_site,Customer service was unhelpful and rude. Won't be buying again.,Negative,1,CUST4093,Accessories
+FB00702,2024-03-25 13:16:00,social_media,Standard quality. Similar to other cloud service in the market.,Neutral,7,CUST7743,Electronics
+FB00703,2024-02-25 20:36:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,4,CUST1105,Software
+FB00704,2024-09-08 00:06:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,4,CUST3890,Service
+FB00705,2024-04-05 22:08:00,review_site,Impressed with the product quality. Worth every penny!,Positive,9,CUST4482,Software
+FB00706,2024-04-12 01:47:00,email,Delivery took 24 hours which is acceptable.,Neutral,7,CUST3721,Electronics
+FB00707,2024-05-30 02:24:00,email,"  It's fine. Not great, not terrible. Just average.",Neutral,6,CUST1155,Electronics
+FB00708,2024-05-16 00:42:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST9520,Service
+FB00709,2024-09-05 15:48:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST4925,Service
+FB00710,2024-07-23 12:39:00,review_site,VERY DISAPPOINTED WITH THE QUALITY. NOT WORTH THE PRICE.,Negative,1,CUST3013,Service
+FB00711,2024-05-07 11:28:00,social_media,Very poor quality. The dashboard is practically unusable.,Negative,1,CUST1272,Service
+FB00712,2024-01-24 23:20:00,social_media,Exceptional service. The team went above and beyond.,Positive,8,CUST8010,Accessories
+FB00713,2024-02-21 23:24:00,chat,Very frustrating experience. The speaker constantly malfunctions.,Negative,1,CUST9158,Electronics
+FB00714,2024-06-03 21:35:00,chat,Exceptional service. The team went above and beyond.,Positive,10,CUST4987,Software
+FB00715,2024-03-28 21:44:00,survey,Outstanding customer support. They resolved my issue in 2 days.,Positive,9,CUST5593,Software
+FB00716,2024-05-11 21:30:00,social_media,The reporting feature doesn't work as advertised. Waste of money.,Negative,1,CUST4666,Electronics
+FB00717,2024-06-24 12:58:00,social_media,It's an okay product. Some features work better than others.,Neutral,5,CUST2436,Electronics
+FB00718,2024-02-15 10:47:00,survey,Satisfactory experience overall. Could be improved.,Neutral,6,CUST1027,Service
+FB00719,2024-02-01 18:34:00,review_site,Delivery was delayed by 3 hours. No communication from the company.,Negative,2,CUST4639,Electronics
+FB00720,2024-07-21 00:34:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST3415,Service
+FB00721,2024-03-15 23:42:00,social_media,I'm very satisfied with my purchase. The app integration works perfectly.,Positive,8,CUST8836,Software
+FB00722,2024-09-10 09:45:00,chat,The smartphone quality is subpar. Feels cheap and flimsy.,Negative,2,CUST1861,Software
+FB00723,2024-09-06 23:25:00,survey,Very frustrating experience. The camera constantly malfunctions.,Negative,4,CUST6706,Accessories
+FB00724,2024-07-19 02:33:00,social_media,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST1886,Service
+FB00725,2024-08-22 20:10:00,chat,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST4573,Software
+FB00726,2024-01-05 11:46:00,chat,Satisfactory experience overall. Could be improved.,Neutral,6,CUST1922,Electronics
+FB00727,2024-07-01 15:11:00,chat,Very disappointed with the quality. Not worth the price.,Negative,4,CUST7619,Software
+FB00728,2024-01-18 03:15:00,survey,I'm thoroughly impressed with the app integration. Works flawlessly!,Positive,10,CUST2468,Accessories
+FB00729,2024-07-14 08:40:00,email,  Horrible experience. Product arrived broken and dirty.,Negative,2,CUST8856,Service
+FB00730,2024-02-18 18:11:00,social_media,The software subscription quality is subpar. Feels cheap and flimsy.,Negative,1,CUST2040,Software
+FB00731,2024-07-26 22:01:00,review_site,I'm thoroughly impressed with the reporting feature. Works flawlessly!,Positive,10,CUST9830,Electronics
+FB00732,2024-04-16 21:57:00,email,"It's fine. Not great, not terrible. Just average.",Neutral,6,CUST1641,Software
+FB00733,2024-10-21 06:41:00,email,The reporting feature is amazing. Makes my life so much easier.,Positive,8,CUST3043,Service
+FB00734,2024-07-05 17:10:00,chat,The connectivity is adequate for my needs...,Neutral,6,CUST9035,Service
+FB00735,2024-09-24 11:38:00,chat,The sound quality exceeded all my expectations. Love it!,Positive,8,CUST1601,Software
+FB00736,2024-03-13 09:54:00,chat,Impressed with the product quality. Worth every penny!,Positive,9,CUST7914,Electronics
+FB00737,2024-10-08 08:16:00,chat,  I'm thoroughly impressed with the search function. Works flawlessly!,Positive,10,CUST9780,Software
+FB00738,2024-02-06 20:46:00,survey,Received damaged product. Return process is a nightmare.,Negative,2,CUST3514,Service
+FB00739,2024-08-10 12:01:00,email,Absolutely love it! Best monitor I've ever used...,Positive,9,CUST6396,Electronics
+FB00740,2024-07-04 10:49:00,email,IT WORKS AS INTENDED. NO MAJOR ISSUES SO FAR.,Neutral,,CUST3023,Software
+FB00741,2024-09-26 23:56:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST5620,Service
+FB00742,2024-02-20 01:10:00,review_site,The case quality is top-notch. Highly recommended!,Positive,10,CUST7597,Accessories
+FB00743,2024-03-06 08:00:00,social_media,Great value for money. Couldn't be happier!,Positive,10,CUST1866,Service
+FB00744,2024-05-07 21:38:00,review_site,The camera quality is adequate for my needs.,Neutral,6,CUST5699,Service
+FB00745,2024-08-07 16:45:00,email,Best purchase I've made this year. mouse is fantastic!,Positive,9,CUST2302,Electronics
+FB00746,2024-05-02 02:10:00,email,Outstanding quality and quick shipping. Five stars!,Positive,9,CUST7946,Software
+FB00747,2024-09-02 15:32:00,survey,Awful service. Had to wait 2 days for a response.,Negative,1,CUST9754,Service
+FB00748,2024-05-05 23:42:00,chat,Received the order in 3 weeks. Everything was in order.,Neutral,7,CUST3864,Electronics
+FB00749,2024-07-06 04:32:00,email,Fantastic experience from start to finish.,Positive,9,CUST6537,Software
+FB00750,2024-10-03 03:18:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,10,CUST7449,Software
+FB00751,2024-06-05 20:32:00,social_media,Very disappointed with the quality. Not worth the price.,Negative,4,CUST5888,Service
+FB00752,2024-02-24 00:22:00,review_site,DELIVERY TOOK 2 DAYS WHICH IS ACCEPTABLE.,Neutral,5,CUST9426,Software
+FB00753,2024-07-29 03:58:00,survey,Very pleased with the purchase. laptop is excellent quality.,Positive,9,CUST7132,Service
+FB00754,2024-07-05 13:57:00,survey,Delivery took a week which is acceptable.,Neutral,,CUST3651,Software
+FB00755,2024-06-30 23:27:00,chat,Terrible experience. The charger stopped working after a week.,Negative,1,CUST7464,Accessories
+FB00756,2024-06-18 01:10:00,survey,The screen is functional but not impressive.,Neutral,7,CUST3087,Service
+FB00757,2024-07-23 16:46:00,chat,I'm thoroughly impressed with the build quality. Works flawlessly!,Positive,8,CUST6638,Electronics
+FB00758,2024-05-01 01:43:00,survey,The stand quality is top-notch. Highly recommended!,Positive,9,CUST2353,Accessories
+FB00759,2024-05-06 19:09:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,3,CUST8031,Software
+FB00760,2024-08-30 22:50:00,chat,Love the cloud service! It's exactly what I was looking for.,Positive,10,CUST4758,Electronics
+FB00761,2024-03-08 12:02:00,survey,Customer service team was incredibly helpful and friendly.!!!,Positive,8,CUST7673,Service
+FB00762,2024-04-28 07:21:00,social_media,Brilliant product! Exactly as described and even better.,Positive,8,CUST2803,Service
+FB00763,2024-07-05 08:22:00,email,Brilliant product! Exactly as described and even better.,Positive,8,CUST6269,Software
+FB00764,2024-05-26 15:17:00,social_media,Absolutely love it! Best tablet I've ever used.,,9,CUST6476,Service
+FB00765,2024-02-27 03:42:00,review_site,The app is okay. Nothing special but does the job.,Neutral,6,CUST9664,Service
+FB00766,2024-05-01 20:17:00,review_site,The search function is functional but not impressive.,Neutral,5,CUST2971,Electronics
+FB00767,2024-10-27 20:52:00,chat,Delivery was delayed by a week. No communication from the company.    ,Negative,4,CUST9741,Software
+FB00768,2024-01-23 04:12:00,survey,The screen is adequate for my needs.,Neutral,6,CUST2923,Accessories
+FB00769,2024-02-04 15:26:00,social_media,Extremely disappointed. Won't recommend to anyone.,Negative,2,CUST1744,Electronics
+FB00770,2024-04-07 23:52:00,survey,It's an okay product. Some features work better than others.,Neutral,5,CUST9344,Accessories
+FB00771,2024-10-14 12:25:00,email,Absolutely love it! Best keyboard I've ever used...,Positive,10,CUST9401,Accessories
+FB00772,2024-09-14 22:46:00,review_site,Extremely disappointed. Won't recommend to anyone.,Negative,3,CUST2951,Software
+FB00773,2024-04-24 01:34:00,email,DECENT PRODUCT FOR THE PRICE. HAS ITS PROS AND CONS.,Neutral,6,CUST5079,Software
+FB00774,2024-09-30 03:00:00,chat,Customer support is non-existent. No one responds to emails.,Negative,3,CUST7690,Service
+FB00775,2024-06-15 01:40:00,review_site,The charger is okay. Nothing special but does the job.,Neutral,5,CUST2743,Accessories
+FB00776,2024-05-11 20:40:00,chat,Absolutely love it! Best app I've ever used.,Positive,9,CUST7479,Software
+FB00777,2024-08-16 07:46:00,chat,  Completely dissatisfied. performance doesn't work properly.,Negative,2,CUST4094,Accessories
+FB00778,2024-04-02 20:18:00,review_site,Excellent service! The mouse exceeded my expectations. Highly recommend!,Positive,10,CUST4077,Electronics
+FB00779,2024-03-14 02:27:00,email,Best purchase I've made this year. adapter is fantastic!,Positive,8,CUST2633,Accessories
+FB00780,2024-07-15 00:07:00,chat,Excellent service! The smartphone exceeded my expectations. Highly recommend!,Positive,9,CUST1221,Electronics
+FB00781,2024-02-24 17:47:00,survey,The headphones is acceptable. Does what it's supposed to do.,Neutral,7,CUST3672,Service
+FB00782,2024-06-18 15:09:00,email,Decent product for the price. Has its pros and cons.,Neutral,,CUST1729,Electronics
+FB00783,2024-10-05 09:06:00,chat,Great value for money. Couldn't be happier!,Positive,8,CUST7998,Accessories
+FB00784,2024-03-16 11:41:00,survey,Very frustrating experience. The monitor constantly malfunctions.,Negative,1,CUST3778,Electronics
+FB00785,2024-04-24 03:18:00,email,Customer support is non-existent. No one responds to emails.,Negative,1,CUST3475,Software
+FB00786,2024-08-07 16:21:00,review_site,Very poor quality. The mobile app is practically unusable.,Negative,3,CUST5702,Service
+FB00787,2024-02-23 08:58:00,chat,Very pleased with the purchase. charger is excellent quality.,Positive,8,CUST6247,Software
+FB00788,2024-07-18 14:46:00,chat,The headphones is nothing like the description. False advertising!,Negative,3,CUST2481,Service
+FB00789,2024-03-06 05:49:00,survey,I'm thoroughly impressed with the customer portal. Works flawlessly!,Positive,10,CUST6463,Software
+FB00790,2024-05-05 12:26:00,survey,Awful service. Had to wait 10 days for a response.,Negative,2,CUST2369,Accessories
+FB00791,2024-09-26 18:49:00,survey,Decent product for the price. Has its pros and cons.  ,Neutral,7,CUST3188,Electronics
+FB00792,2024-01-31 11:23:00,survey,The mouse meets basic expectations. Nothing more.,Neutral,7,CUST4973,Software
+FB00793,2024-04-24 01:47:00,social_media,Poor quality product. Broke within 24 hours of use.,Negative,4,CUST1886,Electronics
+FB00794,2024-10-24 02:30:00,chat,Very poor quality. The battery life is practically unusable.,Negative,,CUST2262,Electronics
+FB00795,2024-10-18 13:09:00,survey,The performance is amazing. Makes my life so much easier.,Positive,9,CUST7742,Service
+FB00796,2024-08-15 20:44:00,review_site,Terrible experience... The mouse stopped working after 3 weeks...,Negative,,CUST3627,Electronics
+FB00797,2024-07-21 13:43:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST3569,Service
+FB00798,2024-02-17 16:24:00,review_site,GREAT QUALITY AND FAST DELIVERY. WILL DEFINITELY ORDER AGAIN!,Positive,10,CUST2264,Accessories
+FB00799,2024-09-01 10:41:00,chat,The case quality is subpar. Feels cheap and flimsy.,Negative,4,CUST5422,Electronics
+FB00800,2024-02-23 02:23:00,email,Absolutely love it! Best router I've ever used.,Positive,10,CUST2070,Software
+FB00801,2024-01-06 09:12:00,review_site,The user interface exceeded all my expectations. Love it!,Positive,,CUST1735,Accessories
+FB00802,2024-01-24 01:20:00,review_site,Customer service was unhelpful and rude. Won't be buying again.,Negative,4,CUST4192,Service
+FB00803,2024-07-19 23:22:00,email,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST9227,Software
+FB00804,2024-01-13 18:50:00,email,The software subscription quality is subpar. Feels cheap and flimsy.,Negative,4,CUST2528,Software
+FB00805,2024-04-20 21:41:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST6593,Accessories
+FB00806,2024-03-08 10:18:00,review_site,Fantastic experience from start to finish.,Positive,8,CUST2228,Software
+FB00807,2024-10-17 20:31:00,survey,Love the laptop! It's exactly what I was looking for.,Positive,8,CUST2541,Accessories
+FB00808,2024-06-09 05:59:00,email,Standard quality. Similar to other camera in the market.,Neutral,6,CUST2165,Software
+FB00809,2024-08-23 08:30:00,email,It works as intended. No major issues so far.,Neutral,6,CUST6955,Service
+FB00810,2024-07-24 13:54:00,social_media,Very poor quality. The payment system is practically unusable.,Negative,3,CUST2367,Accessories
+FB00811,2024-09-16 14:16:00,chat,I'm very satisfied with my purchase. The connectivity works perfectly.  ,Positive,9,CUST7541,Electronics
+FB00812,2024-04-24 12:55:00,survey,Exceptional service. The team went above and beyond.,Positive,10,CUST2787,Electronics
+FB00813,2024-04-02 23:06:00,social_media,It's an okay product. Some features work better than others.,Neutral,6,CUST8967,Software
+FB00814,2024-08-31 03:17:00,chat,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST6245,Electronics
+FB00815,2024-07-13 01:59:00,social_media,  Customer support is non-existent. No one responds to emails.,Negative,3,CUST3885,Electronics
+FB00816,2024-03-13 02:17:00,social_media,The headphones quality is subpar. Feels cheap and flimsy.,Negative,2,CUST4015,Electronics
+FB00817,2024-02-17 13:21:00,survey,Very frustrating experience. The camera constantly malfunctions.,Negative,4,CUST9773,Software
+FB00818,2024-08-11 11:58:00,email,Product stopped working after 10 days. No refund offered.,Negative,2,CUST3369,Service
+FB00819,2024-06-11 00:09:00,email,Exceptional service. The team went above and beyond.     ,Positive,10,CUST8381,Software
+FB00820,2024-08-18 20:37:00,chat,Love the smartphone! It's exactly what I was looking for.,Positive,10,CUST7185,Software
+FB00821,2024-06-27 06:12:00,survey,Product stopped working after 3 hours... No refund offered...,Negative,1,CUST8471,Accessories
+FB00822,2024-07-29 11:22:00,social_media,  The dashboard exceeded all my expectations. Love it!,Positive,9,CUST3898,Software
+FB00823,2024-10-04 13:24:00,email,Very frustrating experience. The stand constantly malfunctions.,Negative,1,CUST2700,Electronics
+FB00824,2024-01-09 19:59:00,survey,Brilliant product! Exactly as described and even better.,Positive,8,CUST9247,Electronics
+FB00825,2024-05-28 13:13:00,survey,Best purchase I've made this year. adapter is fantastic!!!!,Positive,9,CUST7765,Accessories
+FB00826,2024-01-04 11:50:00,social_media,Best purchase I've made this year. cloud service is fantastic!,Positive,9,CUST7794,Software
+FB00827,2024-01-03 13:02:00,social_media,Terrible experience. The laptop stopped working after 3 hours.,Negative,3,CUST3792,Accessories
+FB00828,2024-05-03 17:25:00,chat,Delivery was delayed by 2 weeks. No communication from the company.,Negative,4,CUST7604,Service
+FB00829,2024-09-21 05:27:00,chat,Best purchase I've made this year. tablet is fantastic!     ,Positive,10,CUST6282,Software
+FB00830,2024-02-17 02:01:00,email,The performance is adequate for my needs.,Neutral,7,CUST7265,Electronics
+FB00831,2024-03-07 14:40:00,chat,Fantastic experience from start to finish.,Positive,,CUST9772,Software
+FB00832,2024-07-12 08:42:00,review_site,I'm very satisfied with my purchase. The design works perfectly.,Positive,10,CUST2694,Electronics
+FB00833,2024-08-23 19:07:00,email,Love the smartwatch! It's exactly what I was looking for.,Positive,8,CUST9097,Service
+FB00834,2024-04-16 12:06:00,chat,The laptop is nothing like the description. False advertising!,Negative,1,CUST7879,Accessories
+FB00835,2024-06-09 20:58:00,review_site,Exceptional service... The team went above and beyond...,Positive,10,CUST1515,Electronics
+FB00836,2024-06-24 11:30:00,email,Very poor quality. The battery life is practically unusable.,Negative,3,CUST4159,Electronics
+FB00837,2024-10-01 00:33:00,chat,Extremely disappointed. Won't recommend to anyone.!!!,Negative,3,CUST4600,Electronics
+FB00838,2024-03-05 08:17:00,survey,The speaker is nothing like the description. False advertising!,Negative,3,CUST9123,Accessories
+FB00839,2024-09-19 12:59:00,social_media,Impressed with the product quality. Worth every penny!,Positive,10,CUST7436,Electronics
+FB00840,2024-10-25 18:19:00,review_site,Delivery took 24 hours which is acceptable.,Neutral,6,CUST5451,Service
+FB00841,2024-02-25 19:24:00,survey,The checkout process is adequate for my needs.,Neutral,5,CUST3740,Electronics
+FB00842,2024-09-18 08:37:00,chat,The dashboard is adequate for my needs.,Neutral,5,CUST6286,Accessories
+FB00843,2024-04-05 11:15:00,social_media,Customer service was unhelpful and rude. Won't be buying again.!!!,Negative,1,CUST1178,Service
+FB00844,2024-04-19 14:36:00,chat,The monitor quality is top-notch. Highly recommended!,Positive,10,CUST9638,Software
+FB00845,2024-02-22 17:17:00,social_media,Very poor quality. The mobile app is practically unusable.,Negative,3,CUST4246,Software
+FB00846,2024-01-26 15:31:00,review_site,Very disappointed with the quality... Not worth the price...,Negative,3,CUST7272,Software
+FB00847,2024-10-22 00:18:00,email,Excellent service! The warranty plan exceeded my expectations. Highly recommend!,Positive,9,CUST9740,Electronics
+FB00848,2024-06-21 20:01:00,social_media,"Product is as described. No complaints, no praises.",Neutral,6,CUST6665,Accessories
+FB00849,2024-02-10 17:49:00,survey,The software subscription quality is top-notch. Highly recommended!,Positive,9,CUST2989,Service
+FB00850,2024-02-22 00:14:00,survey,I'm very satisfied with my purchase. The performance works perfectly.,Positive,10,CUST4708,Software
+FB00851,2024-02-15 06:46:00,email,Fantastic experience from start to finish.,Positive,8,CUST1786,Service
+FB00852,2024-02-08 08:21:00,survey,It's a decent case. Does the job reasonably well.,Neutral,7,CUST2964,Software
+FB00853,2024-06-12 04:48:00,survey,Outstanding quality and quick shipping... Five stars!,Positive,9,CUST5596,Service
+FB00854,2024-09-04 07:05:00,chat,It works as intended. No major issues so far.,Neutral,5,CUST2278,Electronics
+FB00855,2024-09-10 01:13:00,social_media,The speaker is okay. Nothing special but does the job.,Neutral,5,CUST4418,Service
+FB00856,2024-06-08 22:29:00,survey,Poor quality product. Broke within 3 weeks of use.,,3,CUST8412,Software
+FB00857,2024-07-23 06:04:00,email,It works as intended. No major issues so far.,Neutral,7,CUST3413,Accessories
+FB00858,2024-02-24 23:07:00,review_site,The payment system is poorly designed and difficult to use.,Negative,4,CUST8416,Service
+FB00859,2024-05-15 03:59:00,review_site,The checkout process exceeded all my expectations. Love it!,Positive,9,CUST8059,Service
+FB00860,2024-01-28 14:17:00,chat,Fantastic experience from start to finish.,Positive,9,CUST5816,Software
+FB00861,2024-07-25 05:38:00,chat,Received damaged product. Return process is a nightmare.,Negative,1,CUST2819,Software
+FB00862,2024-02-28 01:57:00,review_site,Very disappointed with the quality. Not worth the price.  ,Negative,2,CUST7628,Accessories
+FB00863,2024-07-20 03:14:00,social_media,It works as intended. No major issues so far.,Neutral,6,CUST5718,Electronics
+FB00864,2024-02-18 05:32:00,email,Absolutely love it! Best software subscription I've ever used.,Positive,10,CUST3730,Software
+FB00865,2024-06-19 14:09:00,email,Excellent service! The software subscription exceeded my expectations. Highly recommend!!!!,Positive,8,CUST6769,Accessories
+FB00866,2024-10-25 00:31:00,chat,The build quality is poorly designed and difficult to use.,Negative,3,CUST9606,Software
+FB00867,2024-03-16 03:06:00,survey,Very frustrating experience. The router constantly malfunctions.,,3,CUST5153,Service
+FB00868,2024-08-22 00:52:00,survey,Average customer service. Got my issue resolved eventually.,Neutral,7,CUST2847,Service
+FB00869,2024-09-22 23:40:00,social_media,Excellent service! The smartwatch exceeded my expectations. Highly recommend!,Positive,8,CUST9156,Electronics
+FB00870,2024-05-05 18:47:00,email,Completely dissatisfied. sound quality doesn't work properly.,Negative,4,CUST5487,Accessories
+FB00871,2024-09-26 05:16:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,3,CUST4122,Electronics
+FB00872,2024-10-23 16:44:00,social_media,The tablet quality is top-notch. Highly recommended!,Positive,9,CUST2805,Electronics
+FB00873,2024-09-12 21:09:00,chat,Exceptional service. The team went above and beyond.,Positive,10,CUST5974,Accessories
+FB00874,2024-05-27 02:51:00,email,Standard quality. Similar to other laptop in the market.,Neutral,7,CUST1871,Accessories
+FB00875,2024-06-05 00:27:00,review_site,Fantastic experience from start to finish...,Positive,10,CUST3540,Electronics
+FB00876,2024-05-18 04:46:00,social_media,The design is functional but not impressive.,Neutral,6,CUST5075,Accessories
+FB00877,2024-08-04 12:57:00,social_media,The app integration doesn't work as advertised. Waste of money.,Negative,4,CUST3280,Software
+FB00878,2024-05-08 04:26:00,survey,The speaker is functional... Nothing to write home about...,Neutral,5,CUST8158,Electronics
+FB00879,2024-03-11 16:28:00,survey,The cloud service is acceptable. Does what it's supposed to do.,Neutral,6,CUST7721,Accessories
+FB00880,2024-01-15 17:01:00,review_site,Brilliant product! Exactly as described and even better.,Positive,8,CUST9391,Service
+FB00881,2024-03-06 19:34:00,survey,  Satisfactory experience overall. Could be improved.,Neutral,7,CUST1890,Electronics
+FB00882,2024-01-29 08:53:00,email,The build quality doesn't work as advertised. Waste of money.,Negative,3,CUST2989,Electronics
+FB00883,2024-04-14 16:09:00,social_media,Awful service. Had to wait a month for a response.,Negative,2,CUST6093,Electronics
+FB00884,2024-09-05 19:44:00,review_site,Delivery was delayed by 2 days. No communication from the company.,Negative,1,CUST2587,Software
+FB00885,2024-04-14 03:30:00,survey,Terrible experience. The cloud service stopped working after 24 hours.  ,Negative,4,CUST4015,Software
+FB00886,2024-10-06 08:52:00,chat,IT'S A DECENT ADAPTER. DOES THE JOB REASONABLY WELL.,Neutral,5,CUST3797,Software
+FB00887,2024-08-31 15:18:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST2758,Accessories
+FB00888,2024-08-01 13:09:00,review_site,Terrible experience. The mouse stopped working after a week.,Negative,1,CUST5960,Electronics
+FB00889,2024-08-15 01:58:00,social_media,Fantastic experience from start to finish.,Positive,8,CUST9202,Software
+FB00890,2024-06-27 22:33:00,review_site,The cloud service quality is subpar. Feels cheap and flimsy.,Negative,3,CUST6558,Accessories
+FB00891,2024-03-12 08:50:00,review_site,Standard quality. Similar to other case in the market.,Neutral,6,CUST3955,Service
+FB00892,2024-03-07 22:20:00,email,Outstanding quality and quick shipping. Five stars!,Positive,9,CUST1736,Electronics
+FB00893,2024-03-22 07:06:00,email,The notification system doesn't work as advertised. Waste of money.,Negative,2,CUST3850,Accessories
+FB00894,2024-08-03 02:03:00,survey,Absolutely love it! Best keyboard I've ever used.,Positive,8,CUST7132,Electronics
+FB00895,2024-03-30 10:06:00,chat,Exceptional service. The team went above and beyond.,Positive,8,CUST5136,Accessories
+FB00896,2024-08-12 21:18:00,email,Best purchase I've made this year. speaker is fantastic!,Positive,8,CUST1397,Electronics
+FB00897,2024-04-14 01:51:00,social_media,The laptop meets basic expectations. Nothing more.,Neutral,5,CUST4036,Accessories
+FB00898,2024-04-07 06:36:00,email,The cloud service is nothing like the description. False advertising!,Negative,2,CUST8190,Accessories
+FB00899,2024-07-11 02:36:00,review_site,OUTSTANDING CUSTOMER SUPPORT. THEY RESOLVED MY ISSUE IN 2 MONTHS.,Positive,8,CUST9856,Service
+FB00900,2024-01-12 07:52:00,review_site,Very frustrating experience. The keyboard constantly malfunctions.   ,Negative,1,CUST4955,Service
+FB00901,2024-07-23 19:03:00,social_media,The notification system exceeded all my expectations. Love it!,Positive,8,CUST7904,Service
+FB00902,2024-04-12 10:56:00,email,I'm very satisfied with my purchase. The sound quality works perfectly.,Positive,9,CUST4860,Accessories
+FB00903,2024-02-07 18:57:00,review_site,Very poor quality. The checkout process is practically unusable.,Negative,1,CUST8844,Software
+FB00904,2024-05-18 23:02:00,survey,Love the smartphone! It's exactly what I was looking for.,Positive,9,CUST8824,Service
+FB00905,2024-04-26 00:59:00,email,Very disappointed with the quality. Not worth the price.,Negative,4,CUST8899,Electronics
+FB00906,2024-07-17 12:44:00,social_media,The stand meets basic expectations. Nothing more.!!!,Neutral,7,CUST6763,Software
+FB00907,2024-06-24 13:58:00,survey,Average experience. The connectivity works but could be better.,Neutral,5,CUST9785,Electronics
+FB00908,2024-01-08 23:15:00,email,Very disappointed with the quality. Not worth the price.,Negative,3,CUST6146,Service
+FB00909,2024-05-05 09:08:00,review_site,Very poor quality. The notification system is practically unusable.!!!,Negative,3,CUST4372,Accessories
+FB00910,2024-07-01 07:28:00,review_site,Standard quality. Similar to other charger in the market.,Neutral,5,CUST5383,Service
+FB00911,2024-10-04 16:06:00,chat,Very disappointed with the quality. Not worth the price.,Negative,1,CUST3246,Software
+FB00912,2024-06-05 23:35:00,email,  Delivery was delayed by 3 weeks. No communication from the company.,Negative,,CUST1348,Accessories
+FB00913,2024-01-18 08:17:00,survey,  Satisfactory experience overall. Could be improved.,Neutral,,CUST7302,Accessories
+FB00914,2024-01-23 07:13:00,social_media,I'm thoroughly impressed with the mobile app. Works flawlessly!!!!,Positive,10,CUST1425,Service
+FB00915,2024-05-14 18:13:00,email,Excellent service! The router exceeded my expectations. Highly recommend!,Positive,10,CUST2789,Accessories
+FB00916,2024-05-27 17:29:00,survey,The dashboard is adequate for my needs.,Neutral,6,CUST4903,Software
+FB00917,2024-01-08 08:51:00,survey,It works as intended. No major issues so far.,Neutral,7,CUST1632,Service
+FB00918,2024-07-04 08:42:00,social_media,Received damaged product. Return process is a nightmare.,Negative,3,CUST3929,Accessories
+FB00919,2024-08-24 00:28:00,survey,Terrible experience. The adapter stopped working after 3 hours.,Negative,2,CUST1959,Electronics
+FB00920,2024-05-21 19:35:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST9108,Software
+FB00921,2024-04-26 20:11:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,8,CUST8214,Service
+FB00922,2024-01-22 17:45:00,email,Best purchase I've made this year... smartphone is fantastic!,Positive,10,CUST4845,Service
+FB00923,2024-02-25 02:32:00,review_site,Exceptional service. The team went above and beyond.,Positive,9,CUST7084,Accessories
+FB00924,2024-02-06 20:27:00,social_media,Standard quality. Similar to other smartwatch in the market.,Neutral,6,CUST7686,Service
+FB00925,2024-08-28 09:39:00,review_site,Excellent service! The camera exceeded my expectations. Highly recommend!,Positive,8,CUST1418,Electronics
+FB00926,2024-04-18 10:32:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,1,CUST7243,Electronics
+FB00927,2024-02-09 07:36:00,review_site,Received the order in 24 hours. Everything was in order.,Neutral,5,CUST1842,Accessories
+FB00928,2024-09-25 16:28:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST4982,Service
+FB00929,2024-04-28 14:20:00,review_site,"It's fine. Not great, not terrible. Just average.",Neutral,6,CUST9284,Electronics
+FB00930,2024-07-04 20:30:00,review_site,It's a decent monitor. Does the job reasonably well.,Neutral,5,CUST5013,Accessories
+FB00931,2024-10-26 21:08:00,survey,Very poor quality. The app integration is practically unusable.,Negative,1,CUST7898,Software
+FB00932,2024-10-21 15:40:00,social_media,Delivery was delayed by 2 days. No communication from the company.,Negative,4,CUST8698,Electronics
+FB00933,2024-03-05 01:53:00,chat,  The camera quality is adequate for my needs.,Neutral,6,CUST7591,Software
+FB00934,2024-05-30 03:21:00,survey,  The warranty plan is acceptable. Does what it's supposed to do.,Neutral,6,CUST8138,Service
+FB00935,2024-09-01 22:08:00,review_site,The dashboard is amazing. Makes my life so much easier.,Positive,8,CUST7060,Accessories
+FB00936,2024-07-13 10:28:00,social_media,Delivery took a week which is acceptable.,,6,CUST1791,Accessories
+FB00937,2024-05-26 10:24:00,survey,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST9505,Service
+FB00938,2024-10-21 19:20:00,chat,  Love the charger! It's exactly what I was looking for.,Positive,,CUST3774,Service
+FB00939,2024-05-12 19:48:00,email,Love the monitor! It's exactly what I was looking for.!!!,Positive,10,CUST9844,Software
+FB00940,2024-01-04 15:53:00,survey,Excellent service! The charger exceeded my expectations. Highly recommend!,Positive,10,CUST8288,Software
+FB00941,2024-08-20 09:58:00,chat,Love the tablet! It's exactly what I was looking for.,Positive,8,CUST5562,Electronics
+FB00942,2024-06-30 02:47:00,survey,Best purchase I've made this year. headphones is fantastic!,Positive,9,CUST9402,Electronics
+FB00943,2024-06-10 01:27:00,email,Love the cloud service! It's exactly what I was looking for.,Positive,10,CUST1130,Software
+FB00944,2024-03-11 18:24:00,survey,Decent product for the price. Has its pros and cons.,Neutral,5,CUST5630,Software
+FB00945,2024-04-11 20:56:00,review_site,Outstanding customer support. They resolved my issue in 2 days.,Positive,9,CUST4416,Software
+FB00946,2024-01-20 13:44:00,social_media,Received damaged product. Return process is a nightmare.,Negative,2,CUST4799,Service
+FB00947,2024-09-05 15:50:00,email,I'm thoroughly impressed with the reporting feature. Works flawlessly!,Positive,8,CUST5706,Accessories
+FB00948,2024-08-16 10:15:00,social_media,Completely dissatisfied. camera quality doesn't work properly.,Negative,1,CUST7522,Software
+FB00949,2024-09-04 15:38:00,survey,The battery life is adequate for my needs.,Neutral,5,CUST1996,Service
+FB00950,2024-05-13 21:20:00,social_media,The payment system is adequate for my needs.,Neutral,,CUST8954,Software
+FB00951,2024-06-22 20:52:00,review_site,I'm very satisfied with my purchase. The payment system works perfectly.,Positive,8,CUST4378,Electronics
+FB00952,2024-06-17 04:38:00,email,The battery life exceeded all my expectations. Love it!    ,Positive,10,CUST1806,Software
+FB00953,2024-07-04 17:12:00,social_media,Worst purchase ever. The app is completely useless.,Negative,2,CUST6431,Accessories
+FB00954,2024-04-20 17:46:00,review_site,The user interface is poorly designed and difficult to use.,Negative,1,CUST7519,Accessories
+FB00955,2024-01-22 05:18:00,email,Standard quality. Similar to other laptop in the market.,Neutral,5,CUST5463,Electronics
+FB00956,2024-07-12 20:25:00,review_site,Great quality and fast delivery. Will definitely order again!!!!,Positive,8,CUST3487,Electronics
+FB00957,2024-07-19 06:53:00,social_media,Absolutely love it! Best mouse I've ever used.,Positive,8,CUST5490,Accessories
+FB00958,2024-04-13 03:16:00,survey,Product stopped working after 2 months. No refund offered.,Negative,2,CUST5563,Accessories
+FB00959,2024-05-25 22:34:00,social_media,Extremely disappointed. Won't recommend to anyone.,Negative,4,CUST9955,Electronics
+FB00960,2024-08-19 07:36:00,social_media,Terrible experience. The case stopped working after 5 days.,Negative,1,CUST6446,Software
+FB00961,2024-02-12 03:35:00,survey,Delivery took 2 weeks which is acceptable.,Neutral,5,CUST8758,Software
+FB00962,2024-01-31 15:16:00,chat,The customer portal is adequate for my needs.!!!,Neutral,6,CUST9007,Accessories
+FB00963,2024-06-09 20:15:00,email,The adapter is acceptable. Does what it's supposed to do.,Neutral,7,CUST2721,Accessories
+FB00964,2024-02-09 12:08:00,email,Terrible experience. The camera stopped working after a week.,Negative,4,CUST1639,Accessories
+FB00965,2024-09-10 05:40:00,social_media,Received the order in 10 days. Everything was in order.,Neutral,5,CUST2926,Accessories
+FB00966,2024-05-30 23:59:00,chat,Received damaged product. Return process is a nightmare.,Negative,2,CUST5754,Software
+FB00967,2024-07-09 16:38:00,chat,Customer service team was incredibly helpful and friendly.,Positive,10,CUST3690,Accessories
+FB00968,2024-01-06 10:26:00,social_media,The notification system is amazing. Makes my life so much easier.,Positive,8,CUST4074,Software
+FB00969,2024-02-18 17:29:00,email,The tablet is acceptable. Does what it's supposed to do.,Neutral,5,CUST6741,Software
+FB00970,2024-06-25 20:00:00,social_media,Delivery was delayed by 24 hours. No communication from the company.,Negative,3,CUST7607,Service
+FB00971,2024-10-14 17:41:00,chat,The performance is functional but not impressive.,Neutral,6,CUST5307,Electronics
+FB00972,2024-03-05 16:37:00,chat,I'm thoroughly impressed with the screen. Works flawlessly!,Positive,9,CUST3754,Electronics
+FB00973,2024-04-28 06:05:00,social_media,It's a decent smartwatch. Does the job reasonably well.,Neutral,5,CUST2274,Electronics
+FB00974,2024-03-11 16:51:00,chat,Exceptional service. The team went above and beyond.,Positive,8,CUST7442,Accessories
+FB00975,2024-07-16 22:30:00,chat,Average customer service. Got my issue resolved eventually.,Neutral,7,CUST3721,Service
+FB00976,2024-03-14 13:35:00,email,Exceptional service. The team went above and beyond.     ,,8,CUST6991,Accessories
+FB00977,2024-06-26 23:27:00,email,Impressed with the product quality. Worth every penny!,Positive,10,CUST4208,Accessories
+FB00978,2024-07-03 16:12:00,review_site,Terrible experience. The warranty plan stopped working after 3 hours.    ,Negative,1,CUST5473,Electronics
+FB00979,2024-05-20 20:30:00,email,It's an okay product. Some features work better than others.,Neutral,7,CUST8713,Accessories
+FB00980,2024-09-08 05:30:00,email,THE USER INTERFACE EXCEEDED ALL MY EXPECTATIONS. LOVE IT!,Positive,8,CUST7874,Electronics
+FB00981,2024-01-29 14:40:00,review_site,I'm very satisfied with my purchase. The build quality works perfectly.,Positive,8,CUST1273,Service
+FB00982,2024-06-11 22:10:00,survey,Outstanding quality and quick shipping. Five stars!,Positive,9,CUST2007,Electronics
+FB00983,2024-04-08 16:09:00,chat,Received damaged product... Return process is a nightmare...,Negative,4,CUST1052,Service
+FB00984,2024-05-20 17:22:00,review_site,The payment system doesn't work as advertised. Waste of money.,Negative,,CUST8585,Electronics
+FB00985,2024-02-29 02:11:00,chat,Outstanding customer support. They resolved my issue in 2 weeks.,Positive,8,CUST1171,Software
+FB00986,2024-07-10 14:05:00,social_media,The sound quality is poorly designed and difficult to use.,Negative,4,CUST3916,Service
+FB00987,2024-03-12 18:20:00,social_media,Brilliant product! Exactly as described and even better.,Positive,8,CUST5249,Accessories
+FB00988,2024-05-15 02:31:00,survey,Fantastic experience from start to finish.,Positive,10,CUST3793,Electronics
+FB00989,2024-10-26 12:09:00,social_media,The sound quality exceeded all my expectations. Love it!,Positive,10,CUST4398,Service
+FB00990,2024-09-14 17:53:00,social_media,Received damaged product. Return process is a nightmare.,Negative,4,CUST1515,Electronics
+FB00991,2024-09-21 21:40:00,review_site,Worst purchase ever. The software subscription is completely useless.,Negative,3,CUST7191,Electronics
+FB00992,2024-06-14 22:06:00,email,Average customer service. Got my issue resolved eventually.,Neutral,6,CUST4065,Service
+FB00993,2024-06-05 05:29:00,review_site,The battery life exceeded all my expectations. Love it!,Positive,9,CUST8126,Accessories
+FB00994,2024-08-30 07:16:00,chat,Customer support is non-existent. No one responds to emails.,Negative,1,CUST9306,Electronics
+FB00995,2024-08-03 13:49:00,review_site,Received damaged product. Return process is a nightmare.   ,Negative,2,CUST3286,Software
+FB00996,2024-06-19 01:05:00,email,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST3416,Software
+FB00997,2024-03-29 09:19:00,chat,Outstanding customer support. They resolved my issue in a month.,Positive,10,CUST3525,Service
+FB00998,2024-01-03 15:10:00,chat,Average customer service. Got my issue resolved eventually.,Neutral,7,CUST8738,Accessories
+FB00999,2024-08-25 22:15:00,survey,Love the case! It's exactly what I was looking for.,Positive,8,CUST6359,Service
+FB01000,2024-08-05 19:25:00,email,The checkout process exceeded all my expectations. Love it!,Positive,10,CUST4632,Software
+FB01001,2024-04-30 11:23:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST4769,Software
+FB01002,2024-09-12 06:02:00,chat,Impressed with the product quality. Worth every penny!,Positive,10,CUST7974,Software
+FB01003,2024-05-25 09:24:00,review_site,Product quality is moderate. Neither good nor bad.,Neutral,6,CUST2743,Accessories
+FB01004,2024-02-12 11:43:00,review_site,Love the case! It's exactly what I was looking for.,Positive,10,CUST7291,Accessories
+FB01005,2024-01-06 15:41:00,email,I'm thoroughly impressed with the user interface. Works flawlessly!,Positive,10,CUST8377,Service
+FB01006,2024-08-30 22:21:00,email,Awful service. Had to wait 3 weeks for a response.,Negative,4,CUST3463,Electronics
+FB01007,2024-06-21 22:37:00,survey,It works as intended. No major issues so far.,Neutral,,CUST1795,Accessories
+FB01008,2024-05-24 01:07:00,social_media,The adapter is nothing like the description. False advertising!,Negative,3,CUST7974,Service
+FB01009,2024-05-31 00:34:00,social_media,Customer service team was incredibly helpful and friendly.,Positive,9,CUST5877,Electronics
+FB01010,2024-02-27 11:46:00,chat,Very disappointed with the quality. Not worth the price.,Negative,1,CUST3369,Accessories
+FB01011,2024-08-08 08:22:00,social_media,Horrible experience. Product arrived broken and dirty.,Negative,1,CUST7107,Electronics
+FB01012,2024-03-16 19:46:00,survey,The dashboard doesn't work as advertised. Waste of money.,Negative,3,CUST7565,Electronics
+FB01013,2024-04-04 23:16:00,review_site,"Product is as described. No complaints, no praises.",Neutral,6,CUST9422,Software
+FB01014,2024-01-26 11:36:00,social_media,Product quality is moderate. Neither good nor bad.,Neutral,5,CUST9217,Electronics
+FB01015,2024-07-23 05:43:00,chat,Standard quality. Similar to other keyboard in the market.,Neutral,6,CUST5501,Service
+FB01016,2024-08-24 19:50:00,review_site,THE TABLET IS ACCEPTABLE. DOES WHAT IT'S SUPPOSED TO DO.,Neutral,5,CUST5715,Accessories
+FB01017,2024-08-03 20:38:00,social_media,The app is acceptable. Does what it's supposed to do.,Neutral,5,CUST6580,Service
+FB01018,2024-06-26 14:09:00,survey,Exceptional service. The team went above and beyond.,Positive,10,CUST5189,Accessories
+FB01019,2024-01-17 21:54:00,chat,Product stopped working after 10 days. No refund offered.,Negative,1,CUST9676,Service
+FB01020,2024-06-04 09:48:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,2,CUST6761,Accessories
+FB01021,2024-07-31 00:48:00,chat,Standard quality. Similar to other app in the market.,Neutral,7,CUST7200,Electronics
+FB01022,2024-02-19 12:13:00,survey,Impressed with the product quality. Worth every penny!,Positive,10,CUST7693,Service
+FB01023,2024-04-21 13:57:00,review_site,Very poor quality. The customer portal is practically unusable.,Negative,3,CUST9775,Accessories
+FB01024,2024-04-25 12:31:00,survey,No strong feelings either way. It's just a mouse.,Neutral,,CUST5725,Electronics
+FB01025,2024-09-29 10:48:00,survey,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST7722,Software
+FB01026,2024-01-15 19:14:00,email,Great quality and fast delivery. Will definitely order again!,Positive,9,CUST6325,Software
+FB01027,2024-03-26 18:40:00,survey,Very pleased with the purchase. headphones is excellent quality.,Positive,10,CUST9377,Software
+FB01028,2024-03-23 14:23:00,email,Best purchase I've made this year. camera is fantastic!,Positive,9,CUST1506,Software
+FB01029,2024-10-22 14:29:00,email,Best purchase I've made this year. adapter is fantastic!,Positive,10,CUST6427,Software
+FB01030,2024-05-05 14:46:00,survey,Outstanding customer support. They resolved my issue in 6 weeks.,Positive,10,CUST7313,Electronics
+FB01031,2024-08-01 08:56:00,email,The reporting feature exceeded all my expectations. Love it!,Positive,10,CUST5799,Accessories
+FB01032,2024-01-21 11:25:00,chat,Received the order in a week... Everything was in order...,Neutral,5,CUST7004,Accessories
+FB01033,2024-06-22 04:58:00,survey,  Best purchase I've made this year. software subscription is fantastic!,Positive,10,CUST5009,Service
+FB01034,2024-06-24 09:44:00,email,Exceptional service. The team went above and beyond.,Positive,10,CUST3294,Software
+FB01035,2024-09-24 09:01:00,review_site,The checkout process is poorly designed and difficult to use.,Negative,2,CUST5992,Accessories
+FB01036,2024-08-13 21:18:00,social_media,Great quality and fast delivery. Will definitely order again!,Positive,9,CUST4734,Electronics
+FB01037,2024-04-18 18:19:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST7649,Accessories
+FB01038,2024-03-28 11:41:00,survey,Poor quality product. Broke within 3 hours of use.,Negative,4,CUST3770,Accessories
+FB01039,2024-03-30 15:57:00,chat,I'm thoroughly impressed with the design. Works flawlessly!,Positive,8,CUST3459,Service
+FB01040,2024-03-02 20:12:00,review_site,Average customer service. Got my issue resolved eventually.,Neutral,5,CUST4741,Software
+FB01041,2024-07-05 21:02:00,review_site,The tablet quality is subpar. Feels cheap and flimsy.!!!,Negative,4,CUST9567,Software
+FB01042,2024-05-05 08:51:00,review_site,Worst purchase ever. The monitor is completely useless.,Negative,3,CUST5546,Electronics
+FB01043,2024-04-07 23:53:00,review_site,"PRODUCT IS AS DESCRIBED. NO COMPLAINTS, NO PRAISES.",Neutral,7,CUST8819,Accessories
+FB01044,2024-02-20 17:56:00,email,Very disappointed with the quality. Not worth the price.,Negative,4,CUST8799,Software
+FB01045,2024-02-21 17:37:00,survey,Impressed with the product quality. Worth every penny!!!!,Positive,10,CUST4191,Accessories
+FB01046,2024-01-01 08:48:00,survey,Brilliant product! Exactly as described and even better.,Positive,10,CUST9424,Service
+FB01047,2024-06-02 08:55:00,survey,Awful service. Had to wait 2 months for a response.,Negative,,CUST2826,Software
+FB01048,2024-09-06 00:20:00,social_media,Received the order in 3 weeks. Everything was in order.,Neutral,6,CUST2549,Accessories
+FB01049,2024-06-24 20:43:00,social_media,The sound quality exceeded all my expectations. Love it!,Positive,,CUST9221,Service
+FB01050,2024-06-12 16:30:00,chat,"It's fine. Not great, not terrible. Just average.",Neutral,6,CUST4144,Accessories
+FB01051,2024-03-28 05:39:00,social_media,The dashboard is amazing. Makes my life so much easier.,Positive,9,CUST4747,Service
+FB01052,2024-08-29 09:23:00,survey,Great quality and fast delivery. Will definitely order again!,Positive,9,CUST6046,Accessories
+FB01053,2024-10-15 12:48:00,chat,Brilliant product! Exactly as described and even better.,Positive,9,CUST8485,Service
+FB01054,2024-01-10 22:12:00,review_site,  The app integration is functional but not impressive.,Neutral,6,CUST4267,Software
+FB01055,2024-09-14 14:54:00,survey,Customer service team was incredibly helpful and friendly.,Positive,10,CUST8698,Electronics
+FB01056,2024-07-18 22:58:00,email,Product quality is moderate. Neither good nor bad.,Neutral,5,CUST1919,Service
+FB01057,2024-05-21 17:23:00,chat,Horrible experience. Product arrived broken and dirty.  ,Negative,4,CUST3464,Service
+FB01058,2024-10-20 06:35:00,social_media,Outstanding customer support. They resolved my issue in 3 hours.,Positive,10,CUST9700,Service
+FB01059,2024-01-12 04:49:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,2,CUST6263,Accessories
+FB01060,2024-04-26 14:23:00,chat,Overpriced and underwhelming. Not what I expected at all.,Negative,1,CUST2952,Accessories
+FB01061,2024-08-06 12:51:00,email,The smartphone is nothing like the description. False advertising!,Negative,3,CUST8163,Electronics
+FB01062,2024-09-15 10:50:00,email,The app integration exceeded all my expectations. Love it!,Positive,8,CUST2509,Electronics
+FB01063,2024-09-29 05:51:00,email,Great value for money. Couldn't be happier!,Positive,8,CUST8060,Service
+FB01064,2024-08-26 14:56:00,survey,The router meets basic expectations. Nothing more.,Neutral,6,CUST9646,Accessories
+FB01065,2024-01-11 12:36:00,social_media,  Very frustrating experience. The laptop constantly malfunctions.,Negative,2,CUST4651,Service
+FB01066,2024-09-29 14:41:00,chat,Impressed with the product quality. Worth every penny!,Positive,8,CUST6054,Software
+FB01067,2024-02-21 00:34:00,social_media,Absolutely love it! Best smartphone I've ever used.,Positive,8,CUST6166,Software
+FB01068,2024-04-16 06:19:00,social_media,Worst purchase ever. The stand is completely useless.,Negative,2,CUST1447,Software
+FB01069,2024-08-13 03:53:00,survey,It's an okay product. Some features work better than others.,Neutral,6,CUST7540,Software
+FB01070,2024-04-15 12:37:00,review_site,"It's fine. Not great, not terrible. Just average.",Neutral,7,CUST2993,Software
+FB01071,2024-04-17 03:31:00,review_site,It's a decent charger. Does the job reasonably well.,Neutral,5,CUST6895,Accessories
+FB01072,2024-05-10 16:07:00,email,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST6811,Service
+FB01073,2024-06-07 02:27:00,survey,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST1259,Service
+FB01074,2024-06-14 01:09:00,survey,Decent product for the price. Has its pros and cons.,Neutral,5,CUST1638,Electronics
+FB01075,2024-04-17 23:42:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST3480,Software
+FB01076,2024-07-05 03:50:00,social_media,Delivery took a month which is acceptable.,Neutral,7,CUST5344,Service
+FB01077,2024-01-15 00:21:00,review_site,Terrible experience. The software subscription stopped working after 3 weeks.,Negative,1,CUST7177,Software
+FB01078,2024-03-21 03:00:00,survey,Fantastic experience from start to finish.,Positive,8,CUST8609,Accessories
+FB01079,2024-10-01 14:08:00,chat,It's a decent laptop. Does the job reasonably well.,Neutral,6,CUST6290,Service
+FB01080,2024-02-19 15:31:00,chat,Outstanding quality and quick shipping. Five stars!,Positive,8,CUST2346,Electronics
+FB01081,2024-07-25 09:56:00,social_media,Very poor quality. The connectivity is practically unusable.,Negative,3,CUST8571,Service
+FB01082,2024-03-08 10:27:00,chat,Customer support is non-existent. No one responds to emails.,Negative,2,CUST1234,Software
+FB01083,2024-01-18 07:10:00,chat,It's an okay product. Some features work better than others.,Neutral,6,CUST7646,Accessories
+FB01084,2024-04-19 14:39:00,review_site,It works as intended. No major issues so far.,Neutral,7,CUST6527,Service
+FB01085,2024-04-05 08:21:00,email,Product quality is moderate... Neither good nor bad...,Neutral,6,CUST6987,Accessories
+FB01086,2024-01-14 17:08:00,social_media,LOVE THE MONITOR! IT'S EXACTLY WHAT I WAS LOOKING FOR.,Positive,9,CUST8414,Accessories
+FB01087,2024-10-10 02:55:00,chat,Great value for money. Couldn't be happier!,Positive,10,CUST1273,Software
+FB01088,2024-06-30 16:38:00,review_site,Poor quality product... Broke within 10 days of use...,Negative,2,CUST3732,Service
+FB01089,2024-03-22 03:43:00,survey,Delivery took 10 days which is acceptable.,Neutral,7,CUST4312,Service
+FB01090,2024-01-26 12:18:00,social_media,It's an okay product. Some features work better than others.,Neutral,5,CUST1005,Electronics
+FB01091,2024-05-08 22:35:00,chat,Very frustrating experience. The speaker constantly malfunctions.,Negative,2,CUST8879,Software
+FB01092,2024-05-04 12:50:00,email,Worst purchase ever. The stand is completely useless.,Negative,3,CUST4707,Service
+FB01093,2024-03-12 12:07:00,email,Outstanding quality and quick shipping. Five stars!    ,Positive,8,CUST9529,Service
+FB01094,2024-09-25 03:49:00,review_site,It's a decent software subscription. Does the job reasonably well.,Neutral,5,CUST8444,Software
+FB01095,2024-02-06 23:21:00,chat,  Customer service team was incredibly helpful and friendly.,Positive,10,CUST8983,Service
+FB01096,2024-04-25 16:06:00,survey,Outstanding customer support. They resolved my issue in 6 weeks.,Positive,10,CUST7908,Electronics
+FB01097,2024-02-23 08:53:00,social_media,Customer service team was incredibly helpful and friendly.,Positive,9,CUST2361,Electronics
+FB01098,2024-02-21 22:51:00,social_media,Very pleased with the purchase. monitor is excellent quality.,Positive,10,CUST2703,Accessories
+FB01099,2024-10-14 19:53:00,email,Outstanding quality and quick shipping. Five stars!,Positive,10,CUST2615,Electronics
+FB01100,2024-03-01 07:23:00,survey,Satisfactory experience overall. Could be improved.,Neutral,6,CUST9564,Electronics
+FB01101,2024-07-23 20:47:00,social_media,The sound quality is adequate for my needs.,Neutral,7,CUST2618,Service
+FB01102,2024-07-30 00:46:00,social_media,Exceptional service. The team went above and beyond.,Positive,8,CUST8307,Electronics
+FB01103,2024-06-15 14:44:00,social_media,It works as intended. No major issues so far.,Neutral,7,CUST7575,Service
+FB01104,2024-03-29 15:54:00,social_media,Customer service was unhelpful and rude. Won't be buying again.,Negative,2,CUST6010,Electronics
+FB01105,2024-02-16 20:25:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST6521,Accessories
+FB01106,2024-07-04 05:10:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST9818,Software
+FB01107,2024-07-22 19:44:00,social_media,Customer service was unhelpful and rude. Won't be buying again.,Negative,4,CUST3388,Service
+FB01108,2024-09-29 11:25:00,social_media,The case meets basic expectations. Nothing more.,Neutral,5,CUST4683,Accessories
+FB01109,2024-01-21 07:35:00,chat,Poor quality product. Broke within 5 days of use.,Negative,2,CUST4700,Accessories
+FB01110,2024-04-20 04:00:00,survey,Standard quality. Similar to other monitor in the market.,Neutral,6,CUST4149,Accessories
+FB01111,2024-04-05 16:37:00,social_media,The warranty plan quality is subpar. Feels cheap and flimsy.,Negative,3,CUST8066,Service
+FB01112,2024-07-05 07:20:00,chat,The design exceeded all my expectations. Love it!,Positive,10,CUST9819,Software
+FB01113,2024-02-19 16:45:00,chat,Product quality is moderate. Neither good nor bad.,Neutral,7,CUST6707,Software
+FB01114,2024-08-26 08:36:00,chat,Very disappointed with the quality. Not worth the price.,Negative,1,CUST1362,Accessories
+FB01115,2024-10-13 20:03:00,social_media,Average customer service. Got my issue resolved eventually.,Neutral,5,CUST5128,Electronics
+FB01116,2024-09-08 13:45:00,social_media,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST6415,Software
+FB01117,2024-10-18 16:26:00,social_media,Poor quality product. Broke within 2 days of use.,Negative,1,CUST2960,Electronics
+FB01118,2024-02-02 16:26:00,chat,The connectivity is amazing. Makes my life so much easier.,Positive,8,CUST1483,Accessories
+FB01119,2024-03-02 10:05:00,chat,Love the case! It's exactly what I was looking for.,Positive,9,CUST6624,Software
+FB01120,2024-02-19 09:22:00,chat,  Worst purchase ever. The stand is completely useless.,Negative,2,CUST6754,Electronics
+FB01121,2024-06-22 14:48:00,review_site,The screen doesn't work as advertised. Waste of money.,Negative,1,CUST1969,Service
+FB01122,2024-02-18 05:00:00,review_site,Extremely disappointed. Won't recommend to anyone.,Negative,1,CUST7141,Electronics
+FB01123,2024-03-29 06:40:00,email,It's a decent software subscription. Does the job reasonably well.,Neutral,6,CUST3534,Service
+FB01124,2024-10-20 05:57:00,email,Exceptional service. The team went above and beyond.,Positive,9,CUST1635,Electronics
+FB01125,2024-06-08 09:06:00,chat,Fantastic experience from start to finish.,Positive,9,CUST3543,Service
+FB01126,2024-08-20 21:35:00,chat,The adapter quality is subpar. Feels cheap and flimsy.,Negative,3,CUST6991,Software
+FB01127,2024-05-02 15:12:00,review_site,I'm thoroughly impressed with the checkout process. Works flawlessly!,Positive,9,CUST2618,Electronics
+FB01128,2024-06-13 16:36:00,social_media,Product stopped working after 24 hours. No refund offered.,Negative,2,CUST6248,Software
+FB01129,2024-08-17 06:18:00,social_media,  Completely dissatisfied. mobile app doesn't work properly.,Negative,1,CUST8931,Accessories
+FB01130,2024-06-05 15:50:00,social_media,Standard quality. Similar to other smartphone in the market.,Neutral,5,CUST9893,Software
+FB01131,2024-06-09 23:03:00,review_site,The user interface exceeded all my expectations. Love it!,Positive,9,CUST1859,Accessories
+FB01132,2024-09-17 16:54:00,email,Delivery took 6 weeks which is acceptable.,Neutral,5,CUST8491,Software
+FB01133,2024-04-23 22:20:00,email,"Product is as described. No complaints, no praises.",Neutral,7,CUST1741,Accessories
+FB01134,2024-04-15 22:07:00,chat,Super happy with my order. Everything arrived perfectly packed.,Positive,9,CUST7388,Software
+FB01135,2024-07-09 12:02:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,9,CUST6074,Software
+FB01136,2024-05-19 13:44:00,survey,Terrible experience. The stand stopped working after 24 hours.,Negative,2,CUST5152,Electronics
+FB01137,2024-07-21 01:44:00,chat,Exceptional service. The team went above and beyond.,Positive,8,CUST9004,Electronics
+FB01138,2024-04-03 17:20:00,review_site,Worst purchase ever. The keyboard is completely useless.,Negative,3,CUST5284,Electronics
+FB01139,2024-03-02 12:52:00,survey,Delivery was delayed by 5 days. No communication from the company.,Negative,1,CUST8844,Electronics
+FB01140,2024-02-27 07:02:00,social_media,I'm thoroughly impressed with the design. Works flawlessly!,Positive,10,CUST8177,Software
+FB01141,2024-08-14 19:49:00,review_site,Very disappointed with the quality. Not worth the price.,Negative,1,CUST1232,Software
+FB01142,2024-06-23 08:58:00,survey,Delivery took a month which is acceptable.,Neutral,5,CUST7226,Software
+FB01143,2024-05-29 16:04:00,email,Decent product for the price. Has its pros and cons.,Neutral,6,CUST8217,Electronics
+FB01144,2024-05-05 19:33:00,email,Standard quality. Similar to other app in the market.,Neutral,6,CUST2824,Electronics
+FB01145,2024-07-28 16:34:00,survey,EXCELLENT SERVICE! THE CAMERA EXCEEDED MY EXPECTATIONS. HIGHLY RECOMMEND!,Positive,8,CUST1056,Electronics
+FB01146,2024-07-17 18:07:00,survey,Decent product for the price... Has its pros and cons...,Neutral,7,CUST5627,Accessories
+FB01147,2024-08-18 23:15:00,survey,Very pleased with the purchase. keyboard is excellent quality.,Positive,8,CUST9789,Service
+FB01148,2024-04-24 04:18:00,survey,Worst purchase ever. The case is completely useless.,Negative,1,CUST5912,Software
+FB01149,2024-01-22 14:26:00,chat,The search function exceeded all my expectations. Love it!,Positive,,CUST7648,Accessories
+FB01150,2024-08-01 14:46:00,survey,Exceptional service. The team went above and beyond.,Positive,9,CUST3180,Software
+FB01151,2024-05-05 06:45:00,survey,Impressed with the product quality. Worth every penny!,Positive,9,CUST9981,Accessories
+FB01152,2024-07-10 20:19:00,survey,Impressed with the product quality. Worth every penny!     ,Positive,10,CUST1833,Software
+FB01153,2024-04-21 10:35:00,email,Worst purchase ever. The case is completely useless.,Negative,4,CUST4382,Accessories
+FB01154,2024-10-17 21:11:00,chat,Received damaged product. Return process is a nightmare.,Negative,2,CUST7738,Service
+FB01155,2024-08-27 07:55:00,review_site,The software subscription meets basic expectations. Nothing more.,Neutral,7,CUST1578,Electronics
+FB01156,2024-02-03 02:01:00,chat,Excellent service! The smartphone exceeded my expectations. Highly recommend!,Positive,9,CUST3467,Software
+FB01157,2024-06-06 02:23:00,social_media,Very poor quality. The payment system is practically unusable.,Negative,2,CUST5968,Electronics
+FB01158,2024-10-14 05:57:00,survey,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST3593,Accessories
+FB01159,2024-05-23 22:54:00,survey,DECENT PRODUCT FOR THE PRICE. HAS ITS PROS AND CONS.,Neutral,6,CUST7215,Accessories
+FB01160,2024-03-28 00:37:00,review_site,Average customer service. Got my issue resolved eventually.,Neutral,6,CUST6633,Service
+FB01161,2024-02-13 11:04:00,email,The app integration is amazing. Makes my life so much easier.,Positive,,CUST4229,Service
+FB01162,2024-05-29 22:50:00,chat,Customer service was unhelpful and rude. Won't be buying again.,Negative,4,CUST6983,Service
+FB01163,2024-04-08 16:17:00,chat,Extremely disappointed. Won't recommend to anyone.,Negative,1,CUST6023,Service
+FB01164,2024-08-17 13:21:00,review_site,VERY DISAPPOINTED WITH THE QUALITY. NOT WORTH THE PRICE.,Negative,,CUST1314,Service
+FB01165,2024-07-13 06:57:00,survey,Very pleased with the purchase. case is excellent quality.,Positive,9,CUST6499,Service
+FB01166,2024-09-19 13:26:00,social_media,Overpriced and underwhelming. Not what I expected at all.,Negative,4,CUST5369,Electronics
+FB01167,2024-08-18 21:05:00,chat,The cloud service quality is top-notch. Highly recommended!,Positive,8,CUST2219,Software
+FB01168,2024-07-10 02:09:00,email,Satisfactory experience overall. Could be improved.  ,Neutral,,CUST3559,Accessories
+FB01169,2024-06-18 21:06:00,chat,Very poor quality. The user interface is practically unusable.,Negative,1,CUST2502,Electronics
+FB01170,2024-01-02 13:50:00,review_site,Best purchase I've made this year. speaker is fantastic!,Positive,10,CUST4156,Accessories
+FB01171,2024-04-11 22:31:00,email,Absolutely love it! Best camera I've ever used.,Positive,10,CUST8250,Software
+FB01172,2024-09-16 00:05:00,chat,Delivery took 3 weeks which is acceptable.,Neutral,7,CUST3031,Electronics
+FB01173,2024-04-06 05:54:00,review_site,Overpriced and underwhelming. Not what I expected at all.,Negative,3,CUST7754,Service
+FB01174,2024-04-21 13:16:00,social_media,Customer support is non-existent. No one responds to emails.,Negative,3,CUST3642,Electronics
+FB01175,2024-02-01 02:31:00,survey,Fantastic experience from start to finish.,Positive,10,CUST1196,Electronics
+FB01176,2024-06-12 18:49:00,survey,Fantastic experience from start to finish.,Positive,10,CUST7069,Accessories
+FB01177,2024-06-02 15:20:00,survey,Awful service. Had to wait 2 weeks for a response.,Negative,3,CUST8617,Accessories
+FB01178,2024-06-15 12:29:00,survey,No strong feelings either way. It's just a adapter.,Neutral,6,CUST1401,Software
+FB01179,2024-06-11 12:55:00,chat,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST3474,Software
+FB01180,2024-04-21 03:01:00,survey,The software subscription quality is subpar. Feels cheap and flimsy.,Negative,1,CUST7426,Software
+FB01181,2024-06-04 17:17:00,survey,Decent product for the price. Has its pros and cons.,Neutral,6,CUST3618,Accessories
+FB01182,2024-01-31 11:06:00,review_site,Outstanding customer support. They resolved my issue in 2 weeks.,Positive,8,CUST9097,Software
+FB01183,2024-08-01 15:00:00,survey,Standard quality. Similar to other camera in the market.,Neutral,7,CUST2996,Software
+FB01184,2024-09-28 09:21:00,email,Fantastic experience from start to finish.,Positive,8,CUST8324,Service
+FB01185,2024-08-01 07:13:00,social_media,The monitor is acceptable. Does what it's supposed to do.,Neutral,6,CUST6582,Service
+FB01186,2024-04-09 04:20:00,email,Outstanding quality and quick shipping. Five stars!,Positive,9,CUST6135,Electronics
+FB01187,2024-07-15 04:39:00,social_media,The headphones quality is top-notch. Highly recommended!,Positive,10,CUST2096,Accessories
+FB01188,2024-07-18 06:50:00,email,Customer service team was incredibly helpful and friendly.,Positive,8,CUST6361,Service
+FB01189,2024-09-04 17:09:00,chat,Customer service team was incredibly helpful and friendly.,Positive,10,CUST4083,Electronics
+FB01190,2024-05-31 23:03:00,survey,Impressed with the product quality. Worth every penny!,Positive,9,CUST1178,Service
+FB01191,2024-05-13 06:09:00,email,Very frustrating experience. The laptop constantly malfunctions.,Negative,4,CUST7039,Accessories
+FB01192,2024-03-16 14:40:00,email,I'm thoroughly impressed with the camera quality. Works flawlessly!,Positive,9,CUST5481,Accessories
+FB01193,2024-05-21 06:45:00,email,It's a decent adapter. Does the job reasonably well.,Neutral,6,CUST3030,Electronics
+FB01194,2024-06-16 17:30:00,survey,Fantastic experience from start to finish.,Positive,10,CUST6306,Accessories
+FB01195,2024-04-01 10:39:00,review_site,I'm very satisfied with my purchase. The customer portal works perfectly.,Positive,8,CUST1915,Software
+FB01196,2024-09-11 02:59:00,chat,Outstanding customer support. They resolved my issue in a week.,Positive,10,CUST2505,Service
+FB01197,2024-07-01 10:05:00,review_site,Completely dissatisfied. design doesn't work properly.,Negative,1,CUST7821,Accessories
+FB01198,2024-03-20 17:52:00,email,CUSTOMER SERVICE WAS UNHELPFUL AND RUDE. WON'T BE BUYING AGAIN.,Negative,2,CUST1396,Electronics
+FB01199,2024-04-25 15:02:00,review_site,I'm very satisfied with my purchase. The connectivity works perfectly.,Positive,8,CUST6234,Service
+FB01200,2024-07-17 20:42:00,survey,I'm thoroughly impressed with the dashboard. Works flawlessly!,Positive,10,CUST2113,Electronics
+FB00410,2024-04-09 10:53:00,chat,The software subscription is acceptable. Does what it's supposed to do.,Neutral,6,CUST8546,Service
+FB00074,2024-10-24 04:10:00,review_site,VERY POOR QUALITY. THE USER INTERFACE IS PRACTICALLY UNUSABLE.,Negative,4,CUST1496,Accessories
+FB00428,2024-10-11 03:52:00,social_media,Exceptional service... The team went above and beyond...,Positive,9,CUST9098,Electronics
+FB00471,2024-03-22 21:59:00,social_media,Very disappointed with the quality. Not worth the price.,Negative,3,CUST8424,Electronics
+FB01194,2024-06-16 17:30:00,survey,Fantastic experience from start to finish.,Positive,10,CUST6306,Accessories
+FB01007,2024-06-21 22:37:00,survey,It works as intended. No major issues so far.,Neutral,6,CUST1795,Accessories
+FB00015,2024-01-02 08:54:00,email,Poor quality product. Broke within 2 months of use.,Negative,1,CUST3159,Electronics
+FB00716,2024-05-11 21:30:00,social_media,The reporting feature doesn't work as advertised. Waste of money.,Negative,1,CUST4666,Electronics
+FB00166,2024-01-09 03:59:00,chat,Worst purchase ever. The adapter is completely useless.,Negative,4,CUST3161,Service
+FB01192,2024-03-16 14:40:00,email,I'm thoroughly impressed with the camera quality. Works flawlessly!,Positive,9,CUST5481,Accessories
+FB00754,2024-07-05 13:57:00,survey,Delivery took a week which is acceptable.,Neutral,7,CUST3651,Software
+FB01043,2024-04-07 23:53:00,review_site,"PRODUCT IS AS DESCRIBED. NO COMPLAINTS, NO PRAISES.",Neutral,7,CUST8819,Accessories
+FB00337,2024-02-10 06:10:00,review_site,It's an okay product. Some features work better than others.,Neutral,6,CUST1881,Electronics
+FB00814,2024-08-31 03:17:00,chat,Horrible experience. Product arrived broken and dirty.,Negative,2,CUST6245,Electronics
+FB00436,2024-06-30 07:11:00,survey,The notification system is adequate for my needs.,Neutral,,CUST9948,Service
+FB00312,2024-04-14 13:35:00,social_media,The camera quality exceeded all my expectations. Love it!,Positive,9,CUST6024,Service
+FB01099,2024-10-14 19:53:00,email,Outstanding quality and quick shipping. Five stars!,Positive,10,CUST2615,Electronics
+FB00016,2024-07-02 07:37:00,email,Overpriced and underwhelming... Not what I expected at all...,Negative,1,CUST8802,Accessories
+FB00577,2024-04-01 05:53:00,social_media,I'm thoroughly impressed with the design. Works flawlessly!,Positive,9,CUST8454,Accessories
+FB00545,2024-04-19 08:28:00,email,Brilliant product! Exactly as described and even better.,Positive,10,CUST6185,Accessories
+FB01140,2024-02-27 07:02:00,social_media,I'm thoroughly impressed with the design. Works flawlessly!,Positive,10,CUST8177,Software
+FB00767,2024-10-27 20:52:00,chat,Delivery was delayed by a week. No communication from the company.    ,Negative,4,CUST9741,Software
+FB01047,2024-06-02 08:55:00,survey,Awful service. Had to wait 2 months for a response.,Negative,,CUST2826,Software
+FB00796,2024-08-15 20:44:00,review_site,Terrible experience... The mouse stopped working after 3 weeks...,Negative,2,CUST3627,Electronics
+FB00328,2024-05-01 08:30:00,survey,Absolutely love it! Best router I've ever used.,Positive,8,CUST7099,Service
+FB00413,2024-10-19 19:24:00,survey,The app integration is amazing. Makes my life so much easier.,Positive,9,CUST2422,Accessories
+FB00525,2024-09-23 15:50:00,social_media,No strong feelings either way. It's just a speaker.,Neutral,7,CUST9887,Service
+FB00686,2024-06-11 21:30:00,survey,Outstanding customer support. They resolved my issue in 2 weeks.,Positive,9,CUST9372,Software
+FB00401,2024-04-04 04:03:00,social_media,Fantastic experience from start to finish.,Positive,10,CUST6424,Electronics
+FB00670,2024-10-27 06:32:00,email,Horrible experience. Product arrived broken and dirty.,Negative,4,CUST7541,Software
+FB00534,2024-05-27 08:03:00,review_site,Super happy with my order. Everything arrived perfectly packed.,Positive,8,CUST2552,Service
+FB00805,2024-04-20 21:41:00,review_site,Great quality and fast delivery. Will definitely order again!,Positive,10,CUST6593,Accessories
+FB00245,2024-08-10 21:08:00,email,Overpriced and underwhelming. Not what I expected at all.,Negative,,CUST4742,Software
+FB00585,2024-10-10 02:17:00,social_media,The build quality is adequate for my needs.,Neutral,7,CUST8345,Accessories
+FB00925,2024-08-28 09:39:00,review_site,Excellent service! The camera exceeded my expectations. Highly recommend!,Positive,8,CUST1418,Electronics
+FB00060,2024-06-22 05:31:00,email,The charger is nothing like the description. False advertising!,Negative,,CUST8055,Software

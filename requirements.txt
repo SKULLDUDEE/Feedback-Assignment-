@@ -1,0 +1,42 @@
+# Core Data Science Libraries
+pandas==2.1.4
+numpy==1.26.2
+scikit-learn==1.3.2
+
+# NLP and Text Processing
+nltk==3.8.1
+spacy==3.7.2
+textblob==0.17.1
+
+# Deep Learning and Transformers
+torch==2.1.2
+transformers==4.36.2
+sentence-transformers==2.2.2
+
+# Sentiment Analysis and Summarization
+datasets==2.16.1
+evaluate==0.4.1
+
+# Time Series Forecasting
+prophet==1.1.5
+statsmodels==0.14.1
+
+# Web Framework
+streamlit==1.29.0
+flask==3.0.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+wordcloud==1.9.3
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+joblib==1.3.2
+openpyxl==3.1.2
+
+# PDF Generation for Reports
+fpdf==1.7.2
+reportlab==4.0.8
